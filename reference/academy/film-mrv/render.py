@@ -93,7 +93,7 @@ def build(fid, stills=False):
         global KO
         if 'KO' not in globals():
             from kokoro_onnx import Kokoro
-            KO=Kokoro('/home/claude/jsh-brain/reference/studio/models/kokoro-v1.0.onnx','/home/claude/jsh-brain/reference/studio/models/voices-v1.0.bin')
+            KO=Kokoro('/home/claude/models/kokoro-v1.0.onnx','/home/claude/models/voices-v1.0.bin')
         durs=[]
         for i,b in enumerate(beats):
             a,sr=KO.create(b['vo'],voice='af_heart',speed=1.02,lang='en-us'); sf.write(f'vo/{fid}_{i}.wav',a,sr); durs.append(len(a)/sr)

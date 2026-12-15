@@ -18,6 +18,7 @@ async def main(ops):
         if NOW!='real': await pg.clock.install(time=NOW)
         async def rest(r):
             q=r.request
+            if 'rpc/mls_search' in q.url or '/saved_search_alerts' in q.url and q.method=='GET': return await r.fulfill(status=200, content_type='application/json', body='[]')  # founder 10/1: no other brokerages' MLS listings in our films
             try:
                 resp=await r.fetch()
                 if q.method!='GET': log.append((q.method,q.url.split('/rest/v1/')[1][:60],resp.status))
