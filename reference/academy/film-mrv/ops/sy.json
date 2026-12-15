@@ -1,0 +1,1 @@
+[["goto","/"],["wait",3],["btn","More",0],["wait",1.5],["shot","so_more",{"signout":"~Sign out","profile":"~Profile"}],["tapx","Profile"],["wait",2],["into","~Sign out everywhere"],["shot","so_prof",{"everywhere":["~Sign out everywhere",0]}],["dump",-700]]

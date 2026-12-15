@@ -1,0 +1,1 @@
+[["goto","/"],["wait",3.5],["shot","x_home"],["dump",2200],["btn","Documents",0],["wait",2],["shot","x_docs"],["dump",1500],["btn","More",0],["wait",1.5],["shot","x_more"],["dump",-500]]

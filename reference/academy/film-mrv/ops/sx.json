@@ -1,0 +1,3 @@
+[["goto","/login"],["wait",3],["shot","si0",{"email":"css:input[type=email]","pw":"css:input[type=password]","forgot":"~Forgot password","link":"~Email me a sign-in link","go":"btn:Sign in"}],
+ ["tapx","Email me a sign-in link"],["wait",1.5],["shot","si1",{"msg":"~Enter your email"}],["dump",500],
+ ["fill","input[type=email]","jordan.avery@example.com"],["fill","input[type=password]","not-my-password"],["btn","Sign in"],["wait",4],["shot","si2",{"msg":"~match","forgot":"~Forgot password"}],["dump",600]]
