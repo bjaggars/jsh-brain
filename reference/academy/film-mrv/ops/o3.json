@@ -1,0 +1,10 @@
+[["goto","/work"],["wait",3],["btn","Office"],["wait",1.5],["shot","o_office",{"bo":"css:button:has-text('Brokerage office')"}],["tapx","Brokerage office"],["wait",2],["shot","o_panel",{"office":"css:button:has-text('Your office')","setup":"css:button:has-text('Brokerage setup')"}],
+ ["tapx","Brokerage setup"],["wait",2.5],["shot","o_setup",{"head":"~Finish setting up","done":"~1 OF 5 DONE","skip":"~Skip anything","name":"Name your brokerage","std":"Set your office standards","d7":["~7d",0],"keep":"btn:Keep defaults"}],
+ ["into","Personal templates","start"],["wheel",-80],["shot","o_setup2",{"pt":"Personal templates","share":"Sharing to the office","invite":"Invite your agents","go":"btn:Go to Add agent"}],
+ ["goto","/work"],["btn","Office"],["wait",1.5],["tapx","Brokerage office"],["wait",2],["tapx","Your office"],["wait",2.5],
+ ["shot","o_roster",{"name":"Magnolia Park Realty","seats":"3 of 5 seats","add":"btn:Add agent","t1":"css:button:has-text('Active listings')","t2":"css:button:has-text('Under contract')","t3":"css:button:has-text('Closed YTD')","t4":"css:button:has-text('Leads · 30d')","t5":"css:button:has-text('Needs the broker')"}],
+ ["into","~Production by agent","start"],["wheel",-80],["shot","o_prod",{"head":"~Production by agent","csv":"btn:Download CSV","whole":"btn:Whole office"}],
+ ["into","i:ROSTER","start"],["wheel",-80],["shot","o_list",{"head":"i:ROSTER","taken":"~seats taken","broker":"~Nina Calloway · broker","m":["Marcus Bell",-1]}],
+ ["into","~Needs the broker","center"],["shot","o_needsb",{"tune":"btn:Tune","watch":"~Watching:"}],
+ ["into","~Open a report","start"],["wheel",-80],["shot","o_reports",{"head":"~Open a report","r1":["~Production by agent",-1],"r2":["Pipeline",-1],"r3":["Activity",-1],"r4":["Deadlines",-1]}],
+ ["into","btn:Add agent"],["btn","Add agent"],["wait",2],["shot","o_add0"],["dump",-900]]

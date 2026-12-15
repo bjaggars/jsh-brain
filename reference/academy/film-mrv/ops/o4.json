@@ -1,0 +1,5 @@
+[["goto","/work"],["wait",3],["btn","Office"],["wait",1.5],["tapx","Brokerage office"],["wait",2],["tapx","Your office"],["wait",2.5],["btn","Add agent"],["wait",1.5],
+ ["fill","ph:Dana Whitlock","Jenna Ortiz"],["fill","ph:dana@yourbrokerage.com","jenna.ortiz@example.com"],
+ ["shot","o_add",{"add":"btn:Add agent","name":"ph:Dana Whitlock","email":"ph:dana@yourbrokerage.com","role":"css:select","send":"btn:Send invite","seats":"3 of 5 seats"}],
+ ["btn","Send invite"],["wait",4],["shot","o_added",{"seats":"4 of 5 seats","msg":"~Jenna"}],["dump",400],
+ ["into","i:ROSTER","start"],["wheel",-80],["shot","o_list",{"head":"i:ROSTER","taken":"~seats taken","broker":"~Nina Calloway · broker","inv":["~Invited",0],"jenna":["Jenna Ortiz",-1]}],["dump",-900]]

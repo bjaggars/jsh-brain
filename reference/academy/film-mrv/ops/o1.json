@@ -1,0 +1,3 @@
+[["goto","/work"],["wait",3],["tap","Needs you"],["wait",1.5],["shot","o_needs",{"run":"css:button:has-text('Run a brokerage?')"}],["tapx","Run a brokerage?"],["wait",2.5],
+ ["fill","input[placeholder^='Brokerage name']","Magnolia Park Realty"],["shot","o_start",{"head":"Start your brokerage","lead":"~Name it to open your office","name":"css:input[placeholder^='Brokerage name']","go":"btn:Start your brokerage"}],
+ ["btn","Start your brokerage"],["wait",4],["shot","o_walk"],["dump",3000],["wheel",700],["shot","o_walk2"]]

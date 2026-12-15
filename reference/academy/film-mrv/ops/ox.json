@@ -1,0 +1,1 @@
+[["goto","/work"],["wait",4],["shot","x_bhome"],["dump",700],["tap","Needs you"],["wait",1.5],["tapx","Run a brokerage?"],["wait",2.5],["shot","x_prov"],["dump",2500]]

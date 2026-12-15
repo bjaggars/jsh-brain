@@ -1,0 +1,2 @@
+[["goto","/work"],["wait",3],["btn","Office"],["wait",1.5],["tapx","Brokerage office"],["wait",2],["tapx","Your office"],["wait",2.5],["shot","o_added",{"seats":"4 of 5 seats","add":"btn:Add agent","name":"Magnolia Park Realty"}],
+ ["into","i:ROSTER","start"],["wheel",-80],["shot","o_list",{"head":"i:ROSTER","taken":"~seats taken","broker":"~Nina Calloway · broker","inv":["~Invited",0],"jenna":["Jenna Ortiz",-1]}]]

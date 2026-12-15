@@ -1,0 +1,2 @@
+[["goto","/work"],["wait",3],["btn","Office"],["wait",1.5],["tapx","Brokerage office"],["wait",2],["tapx","Your office"],["wait",2.5],["into","~Watching:","center"],["shot","o_needsb",{"tune":"btn:Tune","watch":"~Watching:"}],
+ ["into","~Open a report","center"],["wheel",120],["shot","o_reports",{"head":"~Open a report","r1":["~Production by agent",-1],"r2":["Pipeline",-1],"r3":["Activity",-1],"r4":["Deadlines",-1]}]]
