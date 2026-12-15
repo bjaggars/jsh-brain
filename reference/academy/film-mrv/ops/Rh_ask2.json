@@ -1,0 +1,1 @@
+[["goto","/"],["wait",2],["css","button[aria-label^='Ask MRV']"],["wait",2],["btn","New chat"],["wait",1.5],["shot","ask",{"q1":"How much house can I really afford?","q2":"~Which of my saved homes","how":["~How do I",-1],"report":["Report a problem",-1],"team":["Talk to the MRV team",-1]}]]

@@ -1,4 +1,33 @@
-# MyRealtyVault campus · Agent path · lesson map
+# MyRealtyVault campus · lesson map
+
+## RE-SHOT 2026-12-14 for R32.0–R32.17 (the current state; the 11/12–11/13 notes below are history)
+
+Film set: TEST, Harbor & Oak Realty, dev build at R32.17 run locally. **Film day is Thu 12/17/26**: the camera clock is pinned with `NOW=2026-12-17T08:40:00` (set in `run.sh`), and every film-set date before 11/25 was moved +35 days (`ops/DATE-SHIFT-2026-12-14.md`).
+Run a capture with `./run.sh agent|home ops/<file>.json [functions to proxy]`. The recipes for this shoot are `ops/r*.json` (agent), `ops/rA*.json`, `ops/rB*.json`, `ops/rC.json` (second batch, `CAPDIR=capa`) and `ops/Rh_*.json` (homeowner). Recipes are read-only unless noted below.
+Sign-in: agent with the current password (workspace file only); homeowner through a one-time TEST sign-in made in the database on the founder's word. Neither password was reset.
+Real MLS listings are kept out of the camera: `shoot.py` answers `rpc/mls_search` and saved-search alerts with an empty list (founder 10/1).
+
+| Path | Films | What changed from the 11/13 scripts |
+|---|---|---|
+| Agent · Module 1 | tour, needs, assistant, intro1 | Listings opens inside Deals; red number = Needs you; assistant answer no longer names one client |
+| Agent · Module 2 | addclient, card, pipeline, a_msg, intro2 | "Search your book"; new client found by search (Nora Bennett); Import says CSV; capture `book_maya` |
+| Agent · Module 3 | buyer, preapp, logtour, a_suggest, a_offer, intro3 | Stage row New→Closed, "swipe the row"; Update pre-approval; half-typed Log tour/Log offer kept; "Send 1 home to buyer"; "Write the letter" |
+| Agent · Module 4 | newlisting, page, runlisting, intro4 | Seller's net + Enter the figures; Stage 3 of 9; star a photo for the hero; form filmed with 418 Sandhill Crane Court |
+| Agent · Module 5 | request, calendar, intro5 | Change time or place (capture `cal_open`); request counts once; button "Add task" |
+| Agent · Module 6 | closing, vault, intro6 | "Was to close Dec 5 · 12 days past"; Deadlines = dates still ahead (AF-19); vault lesson ends on Client vaults, nothing uploaded |
+| Agent · Module 7 | form, campaign, results, intro7 | New form for 88 Heron Bend Drive; Paused workflow; Results shows recent emails and sign-ups (no "what to do next") |
+| Agent · Module 8 | a_reports, a_card, a_look, a_connect, a_bench, a_help, intro8 | "3 means 3%"; Sign out = this device; Sign out everywhere (capture `sec`) |
+| Agent | overview, wrap | pictures only |
+| Homeowner · all | h_tour, h_afford, h_search, h_hood, h_docs, h_lender, h_sell, h_own, h_ask, h_cal, h_agent, h_intro1–5, h_overview, h_wrap | **`h_check` (Use your checklist) DROPPED — the checklist is off (founder 11/23).** New home: "Where you are" card, bottom bar Home · Homes · Ask MRV · Documents · More; links are "read-only"; walk-away lines say "(estimate)"; links list is under More → Share documents (capture `sd_links`) |
+
+Film-set data added 12/14 (nothing deleted): client Nora Bennett with buyer profile, pre-approval, tracked home and one tour; a note on Maya Ellis; a showing request from "Jordan Avery" (Fri 12/18 11:00, confirmed, notify function stubbed); open house form for 88 Heron Bend Drive (published); homeowner calendar entry "Tour 305 Cypress Hollow Lane" Sat 12/19; Morgan Reed share link expiry moved to 12/31; Elena Park's draft offer dates moved to 12/21 and 1/22; listing 418 Sandhill Crane Court (a mistaken duplicate of 305 Cypress, renamed).
+Findings logged: myhomevault `docs/BRAIN/BOARD.md` → Academy film-set findings AF-19, AF-20.
+Not covered still: MLS search results, Outlook and SkySlope connections, tab order, team and broker features (invited agent = taken seat), client-with-agent screens ("Coming up", "Links your agent sent", Net proceeds on a client's sale page), iPhone-app-only behaviour (Maps, in-app Documents and How To), sign-in messages, Mission Control.
+
+---
+# HISTORY — first recording
+
+## Agent path · lesson map (11/12–11/13)
 
 Recorded 2026-11-12/13 on TEST (`xhntyqjhvvadtavtszgi`), film-set tenant Harbor & Oak Realty, agent Ava Marshall. Dev branch build of `bjaggars/myhomevault` run locally.
 

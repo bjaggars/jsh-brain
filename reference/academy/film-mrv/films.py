@@ -161,27 +161,28 @@ FILMS={
 'form':L(7,'Create an open house sign-in form','Create_an_open_house_sign-in_form',[
   B('home','Open Marketing',"From Today, tap the Marketing tile.",['marketing'],click='marketing',shot2='mkt_panel'),
   B('mkt_panel','Tap Forms',"Tap Forms.",['forms'],click='forms',shot2='forms'),
-  B('forms','Start with the moment',"Start with the moment. Open house sign-in puts every visitor into your book, tagged with the address.",[[17,277,198,130]],click=[17,277,198,130],shot2='form_pick'),
+  B('forms','Start with the moment',"Start with the moment. Open house sign-in puts every visitor into your book, tagged with the address.",['oh'],click='oh',shot2='form_pick'),
   B('form_pick','Pick the listing',"Pick the listing the open house is for.",['pick']),
   B('form_draft','Your form starts as a draft',"The form is created as a draft, under Your forms. Tap Publish when you are ready.",['state','publish'],click='publish',shot2='form_live'),
-  B('form_live','Live, with a link to share',"Now it is live. Open it on a tablet by the door, email it, or copy the link.",[[18,712,405,52]]),
+  B('form_live','Live, with a link to share',"Now it is live. Open it on a tablet by the door, email it, or copy the link.",['state','email']),
   B('form_draft','Sign-in stand mode',"Sign-in stand mode keeps it ready for the next visitor, and you can add your own thank-you note.",['stand','thanks']),
 ]),
 'campaign':L(7,'Create a just listed email','Create_a_just_listed_email',[
   B('mkt_panel','Tap Emails',"In Marketing, tap Emails.",['emails'],click='emails',shot2='emails'),
   B('emails','Quick email from a template',"Tap Quick email from a template.",['quick'],click='quick',shot2='camp_moment'),
   B('camp_moment','Pick the moment',"Pick the moment: just listed, open house, price reduced, under contract, or just sold.",['jl','oh','pr']),
-  B('camp_ready','Pick the design and the listing',"Choose the design, then choose the listing. Its photo, price, and details are pulled in for you.",['design',[37,535,369,62]]),
+  B('camp_ready','Pick the design and the listing',"Choose the design, then choose the listing. Its photo, price, and details are pulled in for you.",['design','listing']),
   B('camp_ready','Create the campaign',"Tap Create just listed campaign.",['create'],click='create',shot2='camp_made'),
-  B('camp_made','Review it before anything sends',"The email is built in your brand, and waits for your review. Nothing sends until you tap Send.",[],cam=(0,430,443)),
+  B('camp_made','Review it before anything sends',"The email is built in your brand, and waits as a draft for your review. Nothing sends until you tap Send.",['head']),
   B('camp_made','Edit or Send',"Tap Edit to change the words, or Send to choose who gets it.",['edit','send']),
 ]),
 'results':L(7,'Workflows and results','Workflows_and_results',[
   B('mkt_panel','Workflows send themselves',"Workflows are emails that send themselves, like a welcome series for every new client.",['flows'],click='flows',shot2='flows'),
   B('flows','Tap New workflow',"Tap New workflow, give it a name, and choose what starts it: someone joins a group, changes stage, or lands in your book.",['new','hint']),
+  B('flows','Paused means nothing sends',"A workflow marked Paused sends nothing until you turn it back on. If people are waiting in it, it tells you how many.",[[16,215,411,150]]),
   B('mkt_panel','Then check Results',"Then check Results to see whether your marketing is working.",['results'],click='results',shot2='results'),
-  B('results','The last thirty days',"It shows the last thirty days: who joined your list, emails delivered, clicks, and forms filled in.",[[40,255,365,235]]),
-  B('results','What to do next',"And it tells you what to do next, in plain words.",[[40,715,365,130]]),
+  B('results','The last thirty days',"It shows the last thirty days: who joined your list, emails delivered, clicks, and forms filled in.",['head','joined']),
+  B('results','Recent emails and sign-ups',"Below are your recent emails, with who opened and clicked, and each form with how many visitors signed up.",[],cam='bottom'),
 ]),
 }
 # ---------------- Module intros (required), overview (Start here), wrap-up
@@ -220,7 +221,7 @@ FILMS.update({
   T('mkt_panel','Marketing, built in',"This module is marketing. It lives in the same app as your clients and listings, so nothing is typed twice.",['Emails, workflows, forms, results']),
   T('form_live','Capture every lead',"You can create an open house sign-in form that puts every visitor into your book.",['Start with the moment','Live with a link in a minute']),
   T('camp_made','Email in your brand',"You can build a just listed email from a listing, and review it before anything sends.",['Photo, price, and details pulled in','Nothing sends until you tap Send']),
-  T('results','Know what is working',"And you can set up emails that send themselves, and check your results.",['Workflows','The last thirty days, in plain words']),
+  T('results','Know what is working',"And you can set up emails that send themselves, and check your results.",['Workflows','The last thirty days']),
 ]),
 'overview':dict(kind='overview',module='Start here',title='MyRealtyVault for agents',sub='Every home. Every deal. One vault.',file='Agent_Overview',m=0,
   outro=('MyRealtyVault','Every home. Every deal. One vault.','Start with Module 1: your day on one screen.'),beats=[

@@ -1,0 +1,1 @@
+[["goto","/work"],["btn","Office"],["wait",1.5],["tapx","Profile, look and logo"],["wait",1.5],["tap","Your card"],["wait",1.5],["into","btn:Save profile"],["shot","card2",{"logo":"~Upload logo","save":"btn:Save profile","tone":"~Text message tone"}]]

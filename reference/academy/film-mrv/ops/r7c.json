@@ -1,0 +1,1 @@
+[["goto","/work"],["css","button:has-text('Emails, workflows')"],["wait",1.5],["tap","Forms"],["wait",1.5],["shot","forms",{"tabs":"btn:Forms","oh":"~Open house sign-in","guide":"~Buyer guide","worth":"~What's my home worth"}]]

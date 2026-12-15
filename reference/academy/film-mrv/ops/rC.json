@@ -1,0 +1,1 @@
+[["goto", "/work"], ["btn", "Office"], ["wait", 1.6], ["tap", "Help"], ["wait", 1.6], ["tap", "How do I add a new client?"], ["wait", 25], ["shot", "help2"], ["dump", -500]]

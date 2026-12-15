@@ -1,0 +1,1 @@
+[["goto", "/"], ["btn", "More", 0], ["wait", 1.8], ["tapx", "Share documents"], ["wait", 1.8], ["shot", "sd_links", {"share": "btn:Share documents", "stop": ["btn:Stop", 0], "who": ["~Morgan Reed", 0], "lead": "~secure link"}], ["dump", 1300]]
