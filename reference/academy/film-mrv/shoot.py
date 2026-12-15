@@ -18,6 +18,9 @@ async def main(ops):
         if NOW!='real': await pg.clock.install(time=NOW)
         async def rest(r):
             q=r.request
+            if 'rpc/mls_search' in q.url and os.environ.get('MLS_FAKE'):
+                rows=[dict(listing_key='FS'+str(i),listing_id='FS10'+str(i),unparsed_address=ad,city='Ocala',state_or_province='FL',postal_code='34471',list_price=pr,property_type='Residential',bedrooms_total=bd,bathrooms_total=ba,living_area=sq,lot_size_acres=0.28,pool_private=False,garage_spaces=2,year_built=yb,property_sub_type='Single Family Residence',list_office_name='Harbor & Oak Realty',list_agent_full_name='Ava Marshall',photos=[dict(url='https://images.pexels.com/photos/%s/pexels-photo-%s.jpeg?auto=compress&cs=tinysrgb&w=1260'%(ph,ph))],standard_status='Active',modification_timestamp='2026-12-1%dT12:00:00Z'%(6-i)) for i,(ad,pr,bd,ba,sq,yb,ph) in enumerate([('305 Cypress Hollow Lane',398000,3,2,1860,2016,'259588'),('88 Heron Bend Drive',412500,3,2,1980,2014,'277667'),('1420 Live Oak Court',489000,4,3,2640,2019,'164558')])]
+                return await r.fulfill(status=200, content_type='application/json', body=json.dumps(rows))  # film-set listings stand in for real MLS results (founder 12/14)
             if 'rpc/mls_search' in q.url or '/saved_search_alerts' in q.url and q.method=='GET': return await r.fulfill(status=200, content_type='application/json', body='[]')  # founder 10/1: no other brokerages' MLS listings in our films
             try:
                 resp=await r.fetch()

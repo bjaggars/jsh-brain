@@ -1,0 +1,4 @@
+[["goto","/"],["wait",3.5],["shot","c_home",{"title":"Ian's vault","coming":"~WHERE YOU ARE · COMING UP","what":"~Showing, Sat, Dec 19","open":"~Open my search","search":"~Ian & Leah Sorensen · home search"}],
+ ["btn","More",0],["wait",1.5],["shot","c_more",{"cal":"~My calendar"}],["tapx","My calendar"],["wait",2],["shot","c_cal",{"day":"~Saturday, Dec 19","row":["~You confirmed",0],"phone":"~Add to my phone"}],
+ ["btn","Documents",0],["wait",2.5],["into","~Links your agent sent","start"],["wheel",-60],["shot","c_links",{"links":"Links your agent sent","lead":"~sent these people a link","who":"~To Harbor Title Co.","stop":["btn:Stop",0]}],
+ ["into","~from your agent"],["shot","c_docs",{"row":"~from your agent","nav":["btn:Documents",0]}]]

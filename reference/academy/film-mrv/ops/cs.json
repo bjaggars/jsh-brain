@@ -1,0 +1,5 @@
+[["goto","/"],["wait",3.5],["shot","s_home",{"where":"~WHERE YOU ARE","open":"~Open my sale","sale":"~418 Sandhill Crane Court","nav":["btn:My sale",0]}],["btn","My sale",0],["wait",2.5],["btn","Skip"],["wait",1],["btn","Not now"],["wait",1],
+ ["into","~My home as the world sees it","start"],["wheel",-70],["shot","s_top",{"head":"~My home as the world sees it","price":"List price","dom":"Days on market","views":"Views this week","show":["Showings",0]}],
+ ["into","~What's happening","start"],["wheel",-70],["shot","s_act",{"head":"~What's happening","showings":"~Showings & open houses","offers":["Offers",0]}],
+ ["into","Net proceeds","start"],["wheel",-70],["shot","s_net",{"head":"Net proceeds","inputs":"My inputs","comm":"~Commission (","tax":"~transfer tax (estimate)","title":"~Title and settlement (estimate)","total":"~Before any mortgage payoff","note":"~Lines marked"}],
+ ["into","~My team","start"],["wheel",-70],["shot","s_team",{"head":"~My team","ava":"Ava Marshall","bench":"~bench"}],["dump",-300]]

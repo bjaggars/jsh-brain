@@ -1,0 +1,3 @@
+[["goto","/work"],["css","button:has-text('Every deal')"],["wait",1.5],["tapx","Add to the vault"],["wait",1.5],["select","select >> nth=0","Ian & Leah Sorensen — Buying"],["wait",1],["select","select >> nth=2","Pre-approval letter"],["select","select >> nth=3","On file"],["fill","input[placeholder^='e.g. Purchase agreement']","Pre-approval letter"],
+ ["file","input[type=file] >> nth=0","Pre-approval letter.pdf"],["btn","Upload"],["wait",6],["dump",500],
+ ["goto","/work"],["css","button:has-text('Every deal')"],["wait",1.5],["tapx","Client vaults"],["wait",2],["tapx","Ian & Leah Sorensen"],["wait",2],["shot","x_cv"],["dump",1200]]
