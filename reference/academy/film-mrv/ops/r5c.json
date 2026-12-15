@@ -1,0 +1,2 @@
+[["goto","/work"],["css","button:has-text('request to confirm') >> nth=1"],["tapx","Full calendar"],["wait",2],["btn","List"],["wait",1],["tapx","Walk-through"],["wait",1.5],["shot","cal_open",{"change":"~Change time or place","title":["~Walk-through",-1]}],["dump",-500],
+ ["goto","/work"],["css","button:has-text('request to confirm') >> nth=1"],["tapx","Full calendar"],["wait",2],["btn","List"],["wait",1],["btn","New"],["wait",1],["btn","Task"],["wait",1],["dump",-400]]

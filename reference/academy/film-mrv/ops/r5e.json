@@ -1,0 +1,1 @@
+[["goto","/work"],["tap","Needs you"],["shot","needs_panel",{"att":"css:button:has-text('Needs your attention')","req":"css:button:has-text('Showing requests')","digest":"css:button:has-text('Your daily digest')","ask":"css:button:has-text('Ask your assistant')"}]]
