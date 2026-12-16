@@ -27,6 +27,20 @@ Also published 12/14: Homeowner Module 6 · Working with your agent (`c_intro`, 
 Film-set data for these: confirmed showing for Ian & Leah Sorensen Sat 12/19 10:00; "Pre-approval letter" added to their vault by Ava, with a link to Harbor Title Co. ending 12/24; Simone Archer made the seller on 418 Sandhill Crane Court (her live sale).
 Also published 12/14: Agent Module 9 · Run a brokerage (`intro9`, `o_start`, `o_agents`, `o_office` in `films_extra_o.py`, captures `capo/`, recipes `ops/o1.json`–`o6.json` with `./run.sh broker`). Filmed on a NEW made-up TEST office, Magnolia Park Realty (broker Nina Calloway, nina.calloway@example.com; agents Marcus Bell, Priya Shah; Jenna Ortiz invited). `o_needs` and `o_start` show the workspace BEFORE it became a brokerage and cannot be re-captured on this office: make another solo workspace to re-shoot them. The invite needs `office-invite` proxied to TEST. Finding AF-21.
 Founder 12/15: Module 9 is OPTIONAL (`opt:true`, `optFor` on the module in curriculum.js): it does not count toward completion or the certificate, and the wrap-up follows Module 8. Mission Control: skip (founder).
+## NEXT SHOOT — Wendy's requests (founder 12/15 21:36: "let's do all of it. Use stand in data."; optional lessons inside the modules they belong to)
+Source list: myhomevault docs/BRAIN/wendy-book-build-charter.md (25 rows), WENDY-CHANGELOG.md (her guide, sections 1–10), STATE/BOARD notes, chat "Wendy's logged defects". Her live request inbox (prod) was NOT read.
+Mark each new lesson `opt:true` on the LESSON (the app and manifest already skip `l.lock`; add `l.opt` handling like the module `opt`, or put them in optional modules) so certificates are unaffected.
+22 lessons, none shot yet:
+- Marketing: (1) create a campaign start to finish (2) block editor (3) bring in a Flodesk campaign — forward to studio@in.myrealtyvault.com, paste a link, or PDF (4) groups and audiences (5) build a workflow (6) templates: save, reuse, share to the office (7) brand kit: logo, colors, fonts, signature (8) ask for a testimonial
+- Listings: (9) reverse prospecting — Listing → Agents for this listing; film with a MADE-UP report, stop at the email preview, NEVER press Send (real agents on TEST)
+- Clients: (10) households / co-buyers on one card (11) merge duplicates (12) import your book (13) follow-up interval (14) Agents section (referral, co-op)
+- Deals, documents, voice: (15) run the vault by voice (16) deadlines pulled from a contract + ask the assistant about an uploaded file (17) land-only and rental buyers (18) Year in Review
+- Office: (19) deactivate an agent and hand off (film on Magnolia Park Realty)
+- Stand-in data, say plainly what she sees once connected: (20) post on social media (SocialPublish.jsx, Meta) (21) SkySlope (22) send from your own mailbox (Outlook)
+FOUND 12/15: on a phone, Marketing → Emails says "Designing from scratch or importing a design? Do that on your computer". So lessons 1–7 must be filmed at COMPUTER size. shoot.py and render.py are phone-only (443×960 capture, phone frame + zoom panel): add a desktop capture size and a wide layout to render.py first, test on one lesson, show the founder.
+Not built, no video: Outlook reply auto-log; live call notes; scanned contracts; emailing the closed-sales agent list (waits on Stellar).
+Find a video (shipped 12/15, jsh-academy): search box on each MRV path (`findVideos` in app.js) and `public/lessons.json` (built by tools/manifest.mjs) at https://academy.jshinnovations.com/lessons.json for the MRV Help bot and assistant; deep link format `https://academy.jshinnovations.com/#mrv-l-<id>` / `#mrh-l-<id>`.
+
 Findings logged: myhomevault `docs/BRAIN/BOARD.md` → Academy film-set findings AF-19, AF-20.
 Not covered still: MLS search results, Outlook and SkySlope connections, tab order, team and broker features (invited agent = taken seat), client-with-agent screens ("Coming up", "Links your agent sent", Net proceeds on a client's sale page), iPhone-app-only behaviour (Maps, in-app Documents and How To), sign-in messages, Mission Control.
 
