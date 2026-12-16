@@ -1,0 +1,2 @@
+[["goto","/work"],["btn","Office"],["wait",1.5],["tapx","Profile, look and logo"],["wait",1.5],["tap","Look and logo"],["wait",2],["file","input[type=file] >> nth=0","harbor-oak-logo.png"],["wait",12],
+ ["js","[...document.querySelectorAll('img')].map(e=>e.src).filter(s=>/cloudinary/.test(s)).concat([...document.querySelectorAll('*')].map(e=>getComputedStyle(e).backgroundImage).filter(s=>/cloudinary/.test(s))).slice(0,6)"]]

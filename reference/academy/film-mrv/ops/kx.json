@@ -1,0 +1,1 @@
+[["goto","/work"],["wait",3],["btn","Marketing"],["wait",2.5],["css","button:has-text('Design, send and schedule')"],["wait",2.5],["btn","New campaign"],["wait",3],["shot","x_new"],["dump",1800]]

@@ -19,4 +19,14 @@ FILMS={
   B('kc_aud2','See the count, then Next',"The count shows how many people will receive it. Click Next: Send.",['count','next'],click='next',shot2='kc_send'),
   B('kc_send','Send now, or later',"Choose Now or Later. Nothing goes out until you click Yes, send it. Send a test to yourself first if you want to see it in your own inbox.",['now','later','yes','test']),
 ]),
+
+'k_editor':L('Edit a design in the block editor','Edit_a_design_in_the_block_editor',[
+  B('kc_made','Click Edit design',"On a campaign, click Edit design to change it yourself.",['edit'],click='edit',shot2='ke_open'),
+  B('ke_open','The email is made of blocks',"The email is made of blocks: logo, eyebrow line, headline, photo, button, and sign-off. The outline on the right lists them in order.",['outline','o1','o3','o5']),
+  B('ke_open','Click text to retype it',"Click any text on the email to retype it in place. Drag the grip on the left edge to move a block.",['tips']),
+  B('ke_head','Font, size, and color',"Select a block, like the headline, and change its font, weight, size, color, and spacing. Suggest offers alternatives.",['font','bigger','smaller','color','suggest']),
+  B('ke_head','Move, duplicate, or delete',"The buttons on the block move it up or down, duplicate it, or delete it.",['up','dup','del']),
+  B('ke_add','Add a block',"Click Add a block for a text box, a photo or graphic, two columns, a headline, a button, and more. It lands below the block you selected.",['add','t1','t2','t3','t4']),
+  B('ke_save','Save design',"Click Save design, then Done editing. Undo takes back your last change, and Save and send me a test puts it in your own inbox.",['undo','save','done']),
+]),
 }

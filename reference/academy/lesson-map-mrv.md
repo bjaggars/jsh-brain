@@ -41,6 +41,8 @@ FOUND 12/15: on a phone, Marketing → Emails says "Designing from scratch or im
 DONE 12/15 22:40: computer-size mode. `WIDE=1` on shoot.py (1280x880 capture, x2) and render.py (500-wide screen + zoom); lessons in `films_wide.py`, captures `capk/`. Lesson 1 `k_campaign` rendered (out/MRV_Lesson_Create_a_marketing_campaign.mp4, 1:18), sent to the founder for his OK, NOT published. Its draft campaign "Price improved · 88 Heron Bend Drive" exists on the film set; the audience pick is not saved between visits, so recipes click Send to again. NEVER click "Yes — send it".
 OPEN with founder: the film set's brand kit logo reads "BRIJE custom homes" (a real brand) and shows in every email design on film.
 Also 12/15: `closing` re-recorded for R32.18 (Late group), published as mrv-l-closing-r33.
+12/15 23:40 founder "Swap it and go": film-set brand kit renamed Harbor & Oak Realty with a made-up logo (film-mrv/harbor-oak-logo.png, hosted on the app's image host; brand_kits eb26293d, old logos were /brand/brije/*). The published phone lesson `campaign` (and any shot showing an email or workflow thumbnail) still shows the old logo: RE-RECORD `campaign`, check `results`.
+PUBLISHED 12/15 (optional, `opt:true` + `wide:true` on the lesson; file suffix -r33): `k_campaign`, `k_editor`. Lessons 3–22 still to film.
 Not built, no video: Outlook reply auto-log; live call notes; scanned contracts; emailing the closed-sales agent list (waits on Stellar).
 Find a video (shipped 12/15, jsh-academy): search box on each MRV path (`findVideos` in app.js) and `public/lessons.json` (built by tools/manifest.mjs) at https://academy.jshinnovations.com/lessons.json for the MRV Help bot and assistant; deep link format `https://academy.jshinnovations.com/#mrv-l-<id>` / `#mrh-l-<id>`.
 
