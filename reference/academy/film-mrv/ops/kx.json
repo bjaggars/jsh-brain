@@ -1,1 +1,2 @@
-[["goto","/work"],["wait",3],["btn","Marketing"],["wait",2.5],["css","button:has-text('Design, send and schedule')"],["wait",2.5],["btn","New campaign"],["wait",3],["shot","x_new"],["dump",1800]]
+[["goto","/work"],["wait",6],["btn","Agent profile and settings"],["wait",4],["css","button:has-text('Your cardName')"],["wait",3],["shot","x_card"],["dump",2500],["wheel",900],["wait",1],["shot","x_card2"],
+["goto","/work"],["wait",6],["btn","Agent profile and settings"],["wait",4],["css","button:has-text('Look and logoWhite')"],["wait",3],["shot","x_look"],["dump",2500],["wheel",900],["wait",1],["shot","x_look2"]]

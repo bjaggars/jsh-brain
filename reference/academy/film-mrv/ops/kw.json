@@ -1,0 +1,1 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",2.5],["css","button:has-text('Automatic follow-ups')"],["wait",3],["btn","New workflow"],["wait",2],["fill","input[placeholder^='Name it']","New buyer check-in"],["shot","kw_name",{"name":"css:input[placeholder^='Name it']","create":"btn:Create"}],["btn","Create"],["wait",5],["shot","x_wfb"],["dump",2500]]

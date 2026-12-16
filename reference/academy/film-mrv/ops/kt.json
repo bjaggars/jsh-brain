@@ -1,0 +1,3 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["css","button:has-text('Price reduced · 88 Heron')"],["wait",12],["into","btn:Save as my template","center"],["wait",1],
+["btn","Save as my template"],["wait",2],["fill","input[placeholder^='Name it']","Harbor price improved"],["wait",1],
+["shot","kt_name",{"name":"css:input[placeholder^='Name it']","save":"btn:Save it"}],["dump",3500],["btn","Save it"],["wait",5],["shot","kt_saved"],["dump",3500]]

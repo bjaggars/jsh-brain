@@ -1,0 +1,3 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["btn","New campaign"],["wait",4],
+["shot","kt_new",{"mine":"css:button:has-text('My templatesLooks')","cur":"css:button:has-text('Curated template')"}],
+["css","button:has-text('My templatesLooks')"],["wait",4],["shot","kt_shelf"],["dump",3000]]

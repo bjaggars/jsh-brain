@@ -1,0 +1,6 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",2.5],["css","button:has-text('Automatic follow-ups')"],["wait",3],["css","button:has-text('New buyer check-in')"],["wait",4],["dump",900],["css","button:has-text('Send email')"],["wait",2],["btn","Remove"],["wait",3],
+["shot","kw_blank",{"need":"~Before this goes live","trig":"css:button:has-text('Add a tri')","email":"btn:Add an email","wait":"btn:Add a wait"}],
+["css","button:has-text('Add a tri')"],["wait",2.5],["select","select >> nth=0","A client’s stage changes to…"],["wait",1],["select","select >> nth=1","Active"],["wait",1],
+["shot","kw_trig",{"when":"css:select >> nth=0","which":"css:select >> nth=1","add":"btn:Add trigger"}],["btn","Add trigger"],["wait",3],
+["shot","kw_trig2",{"trig":"css:button:has-text('Trigger')"}],["dump",1200],
+["css","button:has-text('Add an email')"],["wait",3],["shot","kw_em",{"write":"btn:Write it for me","tpl":"btn:Start from a template","blank":"btn:Start blank"}],["btn","Write it for me"],["wait",4],["shot","x_write"],["dump",2500]]

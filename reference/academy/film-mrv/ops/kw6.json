@@ -1,0 +1,6 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",2.5],["css","button:has-text('Automatic follow-ups')"],["wait",4],
+["js","(()=>{const b=[...document.querySelectorAll('button')].find(x=>x.textContent.includes('New buyer check-in'));if(b){(b.closest('li')||b).style.display='none';return 1}return 0})()"],
+["shot","kw_list",{"new":"btn:New workflow","hint":"~Emails that send themselves","card":"css:button:has-text('New client welcome')"}],
+["btn","New workflow"],["wait",2],
+["js","(()=>{const b=[...document.querySelectorAll('button')].find(x=>x.textContent.includes('New buyer check-in'));if(b){(b.closest('li')||b).style.display='none';return 1}return 0})()"],
+["fill","input[placeholder^='Name it']","New buyer check-in"],["shot","kw_name",{"name":"css:input[placeholder^='Name it']","create":"btn:Create"}]]

@@ -1,0 +1,2 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",2.5],["css","button:has-text('Automatic follow-ups')"],["wait",3],["css","button:has-text('New buyer check-in')"],["wait",4],["css","button:has-text('Send email')"],["wait",12],
+["shot","kw_made",{"pub":"btn:Publish","test":"btn:Send me a test","edit":"btn:Edit design","step":"css:button:has-text('Send email')","draft":"~Draft"}]]

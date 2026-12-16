@@ -1,0 +1,10 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["css","button:has-text('Open house · 1420 Live Oak')"],["wait",10],["btn","Choose audience"],["wait",4],
+["js","(()=>{const e=[...document.querySelectorAll('div,li')].filter(x=>x.textContent.startsWith('Hot leads')&&x.textContent.length<80).pop();if(e){e.style.display='none';return e.textContent}return 0})()"],
+["shot","kg_aud",{"groups":"~Active clients · automatic","send":"btn:Send to","out":"btn:Leave out","new":"btn:New group","imp":"btn:Import a list (CSV)","count":"~0 people will receive it"}],
+["css","button:has-text('New group')"],["wait",2],["fill","input[placeholder^='Group name']","Hot leads"],["fill","ph:Search your book…","bennett"],["wait",2],["css","input[type=checkbox] >> nth=0"],["wait",1],["into","btn:Create group","center"],
+["shot","kg_pick",{"name":"css:input[placeholder^='Group name']","pick":"btn:I’ll pick the people","auto":"btn:Automatic — by a rule","search":"ph:Search your book…","row":"~Nora Bennett","n":"~1 picked"}],
+["btn","Automatic — by a rule"],["wait",2],["select","select >> nth=0","Temperature is"],["wait",1.5],
+["shot","kg_rule",{"auto":"btn:Automatic — by a rule","kind":"css:select >> nth=0","val":"css:select >> nth=1","note":"~Membership stays up to date","create":"btn:Create group"}],
+["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["css","button:has-text('Open house · 1420 Live Oak')"],["wait",10],["btn","Choose audience"],["wait",4],
+["btn","Send to",6],["wait",2.5],["into","~Hot leads · automatic","center"],["shot","kg_made",{"g":"~Hot leads · automatic","count":"~people will receive it","next":"btn:Next: Send"}],["dump",400],
+["css","button:has-text('Import a list')"],["wait",2],["into","~IMPORT A LIST","center"],["shot","kg_imp",{"imp":"btn:Import a list (CSV)","how":"~Bringing your list over","file":"css:input[type=file]"}]]

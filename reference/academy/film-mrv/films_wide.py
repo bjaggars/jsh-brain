@@ -29,4 +29,38 @@ FILMS={
   B('ke_add','Add a block',"Click Add a block for a text box, a photo or graphic, two columns, a headline, a button, and more. It lands below the block you selected.",['add','t1','t2','t3','t4']),
   B('ke_save','Save design',"Click Save design, then Done editing. Undo takes back your last change, and Save and send me a test puts it in your own inbox.",['undo','save','done']),
 ]),
+'k_workflow':L('Build a workflow that sends by itself','Build_a_workflow',[
+  B('kw_list','Emails that send themselves',"A workflow is a set of emails that send themselves when something happens. Open Marketing, then Workflows, and click New workflow.",['hint','new'],click='new',shot2='kw_name'),
+  B('kw_name','Name it',"Name it for what it does, and click Create.",['name','create'],click='create',shot2='kw_blank'),
+  B('kw_blank','Three building pieces',"A workflow has three pieces: a trigger that starts it, emails, and waits between them. The line at the top tells you what is still missing.",['need','trig','email','wait']),
+  B('kw_trig','Pick the trigger',"Click Add a trigger and pick what starts it: a new client is added, a client's stage changes, someone joins a group, or someone fills in a form. Here it starts when a client becomes Active. Click Add trigger.",['when','which','add'],click='add',shot2='kw_trig2'),
+  B('kw_wait','Add a wait',"Click Add a wait to pause before the next step. Set the hours or days, and click Save.",['step']),
+  B('kw_em','Add an email',"Click Add an email. Have it written for you, start from a template, or start blank.",['write','tpl','blank'],click='write',shot2='kw_write'),
+  B('kw_write','Describe the email',"Describe the email in a sentence or two, and click Compose it.",['desc','go'],click='go',shot2='kw_made'),
+  B('kw_made','Check it, then Publish',"The email is written in your brand. Click Edit design to change it, or Send me a test to see it in your own inbox. The workflow stays a draft, and nothing sends, until you click Publish.",['step','edit','test','draft','pub']),
+]),
+'k_groups':L('Groups: choose who gets your emails','Groups_and_audiences',[
+  B('kg_aud','Groups are your audiences',"On a campaign's Choose audience step, your groups are listed. Some are hand-picked. Some are automatic. Every sign-up form gets its own group too.",['groups','send','out']),
+  B('kg_aud','Click New group',"To make your own, click New group.",['new'],click='new',shot2='kg_pick'),
+  B('kg_pick','Pick the people yourself',"Name the group. With I'll pick the people, search your book and check each person you want.",['name','pick','search','row','n']),
+  B('kg_rule','Or let a rule fill it',"Or choose Automatic, by a rule. Pick kind, stage, or temperature, and the value. The group keeps itself up to date as your clients change. Click Create group.",['auto','kind','val','note','create']),
+  B('kg_made','Send to the group',"The new group joins the list. Click Send to, and the count at the top shows how many people will receive the email.",['g','count','next']),
+  B('kg_imp','Bring a list from anywhere',"Coming from Flodesk or another tool? Export your list as a C S V file and click Import a list. People already in your book are recognized, never duplicated.",['imp','how','file']),
+]),
+
+'k_templates':L('Save a design and use it again','Save_a_design_and_use_it_again',[
+  B('kt_camp','Save a look you love',"When a campaign looks the way you want, scroll down its page to My templates and click Save as my template.",['hint','save'],click='save',shot2='kt_name'),
+  B('kt_name','Name it and save',"Name it, and click Save it. In a brokerage office, a checkbox here also shares it with everyone in your office.",['name','save']),
+  B('kt_new','Start a new campaign',"Next time, click New campaign and choose My templates as the design.",['mine'],click='mine',shot2='kt_shelf'),
+  B('kt_shelf','Pick your saved look',"Pick your saved look and choose a listing. The headline, photo, and facts follow the new listing. Then click Create.",['tpl','pick','create']),
+  B('kt_camp','Or duplicate a campaign',"Duplicate campaign does the same from one campaign: every styling choice stays, and the photo, address, and facts come from the listing you pick.",['again','dup']),
+]),
+
+'k_brand':L('Your brand: card, logo, look, and signature','Your_brand',[
+  B('kb_side','Open Profile',"Your brand is set once, in Profile.",['prof'],click='prof',shot2='kb_prof'),
+  B('kb_prof','Two places to know',"Your card holds your name, contact details, logo, and links. Look and logo sets your colors. On the right is how clients see you.",['card','look','see']),
+  B('kb_card','Your card',"On Your card, fill in your agency name, your name, public email, phone, and website. Add your Google review link and social links: they show at the bottom of every marketing email.",['agency','name','email','phone','web','review','social']),
+  B('kb_sig','Signature and logo',"Further down, write your email signature and click Save signature. It goes under every email you send a client, and it is yours alone. Upload your logo, and click Save profile.",['sig','save','savep']),
+  B('kb_look','Look and logo',"In Look and logo, choose white or dark, pick one accent color, and upload your brokerage logo. Your clients' vaults follow the same look. Click Save profile.",['white','dark','blue','green','gold','violet','brok','save']),
+]),
 }

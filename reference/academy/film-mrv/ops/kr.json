@@ -1,0 +1,1 @@
+[["goto","/work"],["wait",3],["btn","Marketing"],["wait",2.5],["css","button:has-text('Design, send and schedule')"],["wait",3],["css","button:has-text('305 Cypress Hollow Lane') >> nth=0"],["wait",12],["into","btn:Refresh preview","center"],["btn","Refresh preview"],["wait",25]]

@@ -1,0 +1,11 @@
+[["goto","/work"],["wait",6],["shot","kb_side",{"prof":"btn:Agent profile and settings"}],["btn","Agent profile and settings"],["wait",4],
+["shot","kb_prof",{"card":"css:button:has-text('Your cardName')","look":"css:button:has-text('Look and logoWhite')","see":"~How clients see you"}],
+["css","button:has-text('Your cardName')"],["wait",3],
+["shot","kb_card",{"agency":"css:input >> nth=0","name":"css:input >> nth=1","email":"css:input >> nth=2","phone":"css:input >> nth=3","web":"css:input >> nth=4","review":"css:input >> nth=5","social":"~Social links show"}],
+["into","btn:Save signature","center"],["wait",1],
+["shot","kb_sig",{"sig":"css:textarea >> nth=-1","save":"btn:Save signature","logo":"btn:Upload logo","savep":"btn:Save profile","tone":"~AI-drafted texts"}],
+["goto","/work"],["wait",6],["btn","Agent profile and settings"],["wait",4],["css","button:has-text('Look and logoWhite')"],["wait",3],
+["shot","kb_look",{"white":"btn:White","dark":"btn:Dark","blue":"btn:Blue","green":"btn:Green","gold":"btn:Gold","violet":"btn:Violet","brok":"btn:Upload brokerage logo","logo":"btn:Logo","photo":"btn:Photo","plain":"btn:Plain","save":"btn:Save profile"}],
+["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["css","button:has-text('Price reduced · 88 Heron')"],["wait",12],["into","btn:Save as my template","center"],["wait",1],
+["shot","kt_camp",{"save":"btn:Save as my template","hint":"~Love this look","dup":"btn:Duplicate campaign","again":"~Duplicate this campaign"}],
+["btn","Save as my template"],["wait",3],["shot","x_tsave"],["dump",3500]]

@@ -1,0 +1,7 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",2.5],["css","button:has-text('Automatic follow-ups')"],["wait",3],["css","button:has-text('New buyer check-in')"],["wait",4],
+["css","button:has-text('Wait for')"],["wait",2.5],["shot","kw_wait",{"step":"css:button:has-text('Wait for')"}],["dump",1500],
+["css","button:has-text('No design yet')"],["wait",2.5],["btn","Write it for me"],["wait",2],
+["fill","textarea","Warm check-in for a new buyer. Ask what they loved and did not love in the homes they have seen so far, and offer to set up the next tours."],
+["fill","ph:What lands in their inbox","How is the home search going?"],["fill","ph:The line under the subject","A quick check-in from Ava"],
+["shot","kw_write",{"desc":"css:textarea","go":"btn:Compose it","subj":"ph:What lands in their inbox"}],
+["btn","Compose it"],["wait",45],["shot","kw_made"],["dump",2500]]

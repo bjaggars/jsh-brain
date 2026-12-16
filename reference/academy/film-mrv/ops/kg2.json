@@ -1,0 +1,5 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["css","button:has-text('Open house · 1420 Live Oak')"],["wait",10],["btn","Choose audience"],["wait",4],
+["btn","Send to",5],["wait",2.5],["into","~Hot leads · automatic","center"],["shot","kg_made",{"g":"~Hot leads · automatic","count":"~people will receive it","next":"btn:Next: Send"}],["js","document.body.innerText.match(/\\d+ (people|person) will receive it/)?.[0]"],
+["css","button:has-text('Import a list')"],["wait",2],["into","~IMPORT A LIST","center"],["shot","kg_imp",{"imp":"btn:Import a list (CSV)","how":"~Bringing your list over","file":"css:input[type=file]"}],
+["goto","/work"],["wait",6],["btn","Agent profile and settings"],["wait",4],["css","button:has-text('Your cardName')"],["wait",3],["fill","textarea >> nth=-1","Ava Marshall\nHarbor & Oak Realty\n(352) 555-0100"],["into","btn:Save signature","center"],["wait",1],
+["shot","kb_sig",{"sig":"css:textarea >> nth=-1","save":"btn:Save signature","logo":"btn:Upload logo","savep":"btn:Save profile","tone":"~AI-drafted texts"}]]
