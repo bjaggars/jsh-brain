@@ -68,6 +68,22 @@ taught it is noted so future-us knows these are scars, not preferences.
 - Verify-the-verifier: when a gate or gate-fix ships, prove the gate
   itself fires.
 
+### 3b. The ring runs in two parts: the change now, the rest at night (Brice, written in 12/15/26, all products)
+- **On each push, the ring runs only the tests for what the change touches.** The founder does not
+  wait on a full ring for every change, and a fix does not queue behind a full regression.
+- **Every night, the rest of the test cases run** against the deployed TEST site. Failures file their
+  own GitHub Issues, the same as any ring failure (tier 3 above), and are read at the next session open.
+- A full ring before a release is run only when the founder asks for one. The nightly run is what makes
+  that safe: nothing goes more than a day unchecked.
+- A product adopts this from MyRealtyVault (the reference implementation), per the Rule of Three in the
+  README: copy the change-to-tests map and the nightly workflow, and adapt.
+- This is SIT. UAT has its own two rounds (§22): the areas a change touches are walked before it ships;
+  the rest is walked in the background.
+- Scar: practiced on MyRealtyVault for weeks and never written here. The founder had to restate it
+  (12/14: "the nightly tests exist so he doesn't have to wait for a full test ring on each release — we
+  seem to keep forgetting"), and again on 12/15 when the Workshop Platform's build handoff needed to tell
+  a brand-new product how JSH tests.
+
 ## 4. Code changes
 - **Verify-after-write, every edit:** string replacement silently no-ops
   on stale targets; assert the change landed (grep/count) before commit.
