@@ -145,7 +145,8 @@ FILMS={
   B('closings','A closing date that has passed',"If the closing date has passed, the card says so, and how many days ago. Update the date, or mark the deal closed.",['late']),
   B('closing_detail','Open the file',"Tap a deal to open its file. The stage row shows where it stands, here stage five of nine: under contract. Swipe the row to see them all.",['name','stagerow']),
   B('closing_detail','Keep the next step current',"Next always names the very next thing to do. Tap the pencil to change it.",['next']),
-  B('deadlines','Deadlines count down for you',"In the calendar, Deadlines counts down the contract dates still ahead, like the inspection period and the appraisal.",['count','r1','r2']),
+  B('deadlines','Deadlines count down for you',"In the calendar, Deadlines counts down every contract date. The line at the top says how many are late, and how many fall in the next thirty days.",['count']),
+  B('deadlines','Late ones come first',"Anything late is listed first, with how many days late. The dates still ahead follow, like the inspection period and the appraisal.",['late','r3','r4','r1','r2']),
   B('attention','The urgent ones come to you',"And anything due soon shows up in Needs you, so a date never slips.",['count',[30,300,385,135]]),
 ]),
 'vault':L(6,"Add a document to a client's vault",'Add_a_document_to_a_clients_vault',[
