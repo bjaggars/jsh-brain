@@ -14,6 +14,10 @@ PAPER,INK,SOFT,BLUE,BRASS=(18,24,30),(232,237,241),(157,170,182),(110,168,232),(
 def cmix(c,a,bg=None):
     bg=bg or PAPER; a=max(0.,min(1.,a)); return tuple(int(bg[i]+(c[i]-bg[i])*a) for i in range(3))
 PX,PY,PW,PH=118,60,443,960            # phone screen on canvas (1 css px = 1 px)
+WIDE=bool(os.environ.get('WIDE'))      # computer-size lessons: a 1280x880 capture shown as a 500-wide screen; boxes are scaled to it
+VW,VH=1280,880
+if WIDE: PW=500; PH=int(PW*VH/VW); PY=(1080-PH)//2+40
+BS=PW/VW if WIDE else 1.0; RAD=(14,8) if WIDE else (58,42); MINW,MARG=(150,26) if WIDE else (300,70)
 ZX,ZY,ZW,ZH=650,236,1150,736          # zoom window
 os.makedirs('vo',exist_ok=True); os.makedirs('out',exist_ok=True)
 import importlib
@@ -26,11 +30,11 @@ def S(n):
     return _s[n]
 def box(shot,k):
     S(shot)
-    if isinstance(k,(list,tuple)): return tuple(k)
-    return tuple(_b[shot][k])
+    if isinstance(k,(list,tuple)): return tuple(v*BS for v in k)
+    return tuple(v*BS for v in _b[shot][k])
 def autocam(boxes):
     x0=min(b[0] for b in boxes); y0=min(b[1] for b in boxes); x1=max(b[0]+b[2] for b in boxes); y1=max(b[1]+b[3] for b in boxes)
-    w=max(x1-x0+70,(y1-y0+70)*ZW/ZH,300); w=min(w,PW); h=w*ZH/ZW
+    w=max(x1-x0+MARG,(y1-y0+MARG)*ZW/ZH,MINW); w=min(w,PW); h=w*ZH/ZW
     x=(x0+x1)/2-w/2; y=(y0+y1)/2-h/2
     return (min(max(x,0),PW-w), min(max(y,0),PH-h), w)
 FULL=(0,PH/2-PW*ZH/ZW/2,PW)
@@ -52,8 +56,8 @@ def prep(film):
             h=PW*ZH/ZW; cy=tgt[1]+tgt[2]*ZH/ZW/2; c0=(0,min(max(cy-h/2,0),PH-h),PW)
         b['cam']=(c0,tuple(tgt)); prev=(tuple(tgt), b.get('shot2',b['shot']))
 def phone_base(d):
-    d.rounded_rectangle((PX-16,PY-16,PX+PW+16,PY+PH+16),58,fill=(6,9,12),outline=(74,88,102),width=3)
-_mask=Image.new('L',(PW,PH),0); ImageDraw.Draw(_mask).rounded_rectangle((0,0,PW-1,PH-1),42,fill=255)
+    d.rounded_rectangle((PX-16,PY-16,PX+PW+16,PY+PH+16),RAD[0],fill=(6,9,12),outline=(74,88,102),width=3)
+_mask=Image.new('L',(PW,PH),0); ImageDraw.Draw(_mask).rounded_rectangle((0,0,PW-1,PH-1),RAD[1],fill=255)
 _zmask=Image.new('L',(ZW,ZH),0); ImageDraw.Draw(_zmask).rounded_rectangle((0,0,ZW-1,ZH-1),26,fill=255)
 def headline(d,kicker,cap,a,y=64):
     d.text((ZX,y),kicker,font=font('Bold',26),fill=cmix(BRASS,a))

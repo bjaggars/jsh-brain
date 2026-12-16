@@ -1,0 +1,5 @@
+[["goto","/work"],["wait",3],["btn","Marketing"],["wait",2.5],["shot","kc_mkt",{"emails":"css:button:has-text('Design, send and schedule')","side":["btn:Marketing",0]}],["css","button:has-text('Design, send and schedule')"],["wait",2.5],
+ ["shot","kc_emails",{"new":"btn:New campaign","imp":"btn:Import a design","tabs":"btn:Drafts 1"}],["btn","New campaign"],["wait",3],
+ ["shot","kc_new",{"head":"~START WITH THE MOMENT","m1":"css:button:has-text('Just listed')","m2":"css:button:has-text('Price reduced')","m3":"css:button:has-text('Newsletter')","m4":"css:button:has-text('Something else')"}],
+ ["css","button:has-text('Price reduced')"],["wait",1.5],["shot","kc_design",{"cur":"css:button:has-text('Curated template')","ai":"css:button:has-text('AI custom')","sig":"css:button:has-text('The signature look')","clean":"css:button:has-text('Clean & minimal')"}],
+ ["btn","Choose listing"],["wait",1.5],["shot","kc_pick"],["dump",-700]]

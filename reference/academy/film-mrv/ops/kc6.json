@@ -1,0 +1,4 @@
+[["goto","/work"],["wait",3],["btn","Marketing"],["wait",2.5],["css","button:has-text('Design, send and schedule')"],["wait",2.5],["btn","New campaign"],["wait",3],["css","button:has-text('Price reduced')"],["wait",1.5],["btn","Choose listing"],["wait",1.5],["into","css:button:has-text('88 Heron Bend Drive')","center"],
+ ["shot","kc_pick",{"pick":"css:button:has-text('88 Heron Bend Drive')","search":"ph:Search your listings…"}],
+ ["goto","/work"],["wait",3],["btn","Marketing"],["wait",2.5],["css","button:has-text('Design, send and schedule')"],["wait",2.5],["css","button:has-text('88 Heron Bend Drive') >> nth=0"],["wait",12],
+ ["btn","Choose audience"],["wait",3],["btn","Send to",0],["wait",2],["into","btn:Next: Send","center"],["shot","kc_aud2",{"count":"~will receive it","g1":"~Active clients · automatic","next":"btn:Next: Send"}]]

@@ -38,6 +38,9 @@ Mark each new lesson `opt:true` on the LESSON (the app and manifest already skip
 - Office: (19) deactivate an agent and hand off (film on Magnolia Park Realty)
 - Stand-in data, say plainly what she sees once connected: (20) post on social media (SocialPublish.jsx, Meta) (21) SkySlope (22) send from your own mailbox (Outlook)
 FOUND 12/15: on a phone, Marketing → Emails says "Designing from scratch or importing a design? Do that on your computer". So lessons 1–7 must be filmed at COMPUTER size. shoot.py and render.py are phone-only (443×960 capture, phone frame + zoom panel): add a desktop capture size and a wide layout to render.py first, test on one lesson, show the founder.
+DONE 12/15 22:40: computer-size mode. `WIDE=1` on shoot.py (1280x880 capture, x2) and render.py (500-wide screen + zoom); lessons in `films_wide.py`, captures `capk/`. Lesson 1 `k_campaign` rendered (out/MRV_Lesson_Create_a_marketing_campaign.mp4, 1:18), sent to the founder for his OK, NOT published. Its draft campaign "Price improved · 88 Heron Bend Drive" exists on the film set; the audience pick is not saved between visits, so recipes click Send to again. NEVER click "Yes — send it".
+OPEN with founder: the film set's brand kit logo reads "BRIJE custom homes" (a real brand) and shows in every email design on film.
+Also 12/15: `closing` re-recorded for R32.18 (Late group), published as mrv-l-closing-r33.
 Not built, no video: Outlook reply auto-log; live call notes; scanned contracts; emailing the closed-sales agent list (waits on Stellar).
 Find a video (shipped 12/15, jsh-academy): search box on each MRV path (`findVideos` in app.js) and `public/lessons.json` (built by tools/manifest.mjs) at https://academy.jshinnovations.com/lessons.json for the MRV Help bot and assistant; deep link format `https://academy.jshinnovations.com/#mrv-l-<id>` / `#mrh-l-<id>`.
 

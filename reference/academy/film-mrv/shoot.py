@@ -13,7 +13,7 @@ CAP=os.environ.get('CAP','cap'); NOW=os.environ.get('NOW','2026-11-12T08:40:00')
 async def main(ops):
     async with async_playwright() as p:
         b=await p.chromium.launch()
-        ctx=await b.new_context(storage_state=os.environ.get('STATE','state.json'), viewport={'width':443,'height':960}, device_scale_factor=3, is_mobile=True, has_touch=True, user_agent=UA, timezone_id='America/New_York', locale='en-US')
+        ctx=await b.new_context(storage_state=os.environ.get('STATE','state.json'), **(dict(viewport={'width':1280,'height':880}, device_scale_factor=2) if os.environ.get('WIDE') else dict(viewport={'width':443,'height':960}, device_scale_factor=3, is_mobile=True, has_touch=True, user_agent=UA)), timezone_id='America/New_York', locale='en-US')
         pg=await ctx.new_page(); log=[]
         if NOW!='real': await pg.clock.install(time=NOW)
         async def rest(r):
