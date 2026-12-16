@@ -1,0 +1,2 @@
+[["goto","/work"],["tap","Office"],["wait",2],["css","button:has-text('Profile, look and logo')"],["wait",3],["css","button:has-text('Connections')"],["wait",5],["into","css:[data-e2e=mailbox-connect]","center"],
+["shot","wo_off",{"h":"~Send from your Outlook","why":"~Connect your Microsoft account once","go":"css:[data-e2e=mailbox-connect]"}]]

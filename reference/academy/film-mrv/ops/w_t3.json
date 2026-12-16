@@ -1,0 +1,1 @@
+[["goto","/work"],["tap","Clients"],["tap","Your book"],["wait",2],["fill","ph:Search your book","Owen"],["wait",1.6],["tap","Owen Bradley"],["wait",3],["tap","i:TESTIMONIAL",-1],["wait",3],["shot","wt_back",{"t":"~Ava made selling our home"}],["dump",-500]]

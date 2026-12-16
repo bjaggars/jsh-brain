@@ -1,0 +1,7 @@
+[["goto","/work"],["tap","Listings"],["tap","Active listings"],["wait",1.5],["tapx","418 Sandhill Crane Court"],["wait",3],["into","btn:Agents","center"],
+["shot","wr_list",{"agents":"btn:Agents","mkt":"btn:Market it"}],["tap","Agents"],["wait",5],["into","~Agents for this listing","start"],
+["shot","wr_closed",{"t1":"btn:Sell homes like this (5)","t2":"btn:Reverse prospecting (5)","why":"~Buyer’s agents who closed","r1":"~Dana Whitlock","d1":"~4 sales like this","refresh":"btn:Refresh now"}],
+["tapx","Reverse prospecting (5)"],["wait",3],["fill","textarea","Agent            Office                  Matches\nRenee Castillo   Paddock Realty Group    3\nTyler Brandt     Fort King Homes         2\nAisha Morgan     Silver Springs Realty   2"],["wait",1],
+["shot","wr_rp",{"t2":"btn:Reverse prospecting (5)","how":"~In Stellar, open this listing","paste":"css:textarea","shots":"btn:Add screenshots","read":"btn:Read the report"}],
+["into","~Renee Castillo","center"],["shot","wr_rows",{"r1":"~Renee Castillo","m1":"~matches 3 saved searches","all":"~Select all (5)","add":"btn:Add all to my agents","email":"css:button:has-text('selected')"}],
+["css","input[type=checkbox] >> nth=0"],["wait",1.5],["css","button:has-text('selected')"],["wait",4],["shot","x_r3"],["dump",-2600]]

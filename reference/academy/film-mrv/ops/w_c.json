@@ -1,0 +1,11 @@
+[["goto","/work"],["tap","Clients"],["tap","Your book"],["wait",2],["btn","Add client"],["wait",2.5],["fill","ph:Name *","Nora Bennet"],["fill","ph:Phone","(352) 555-0140"],["btn","Add to my book"],["wait",4],
+["goto","/work"],["tap","Clients"],["tap","Your book"],["wait",2],["fill","ph:Search your book","Maya"],["wait",1.6],["tap","Maya Ellis"],["wait",3],["css","button[aria-label='Edit Maya Ellis']",-1],["wait",3],["btn","One person"],["wait",2],["btn","Save"],["wait",3],
+["goto","/work"],["tap","Clients"],["tap","Your book"],["wait",2],["fill","ph:Search your book","Bennet"],["wait",2],["shot","wm_dups",{"a":"css:button[aria-label='Edit Nora Bennett']","b":"css:button[aria-label='Edit Nora Bennet']"}],["dump",-700],
+["tap","Nora Bennett"],["wait",3],["shot","wc_card",{"edit":["css:button[aria-label='Edit Nora Bennett']",-1]}],
+["css","button[aria-label='Edit Nora Bennett']",-1],["wait",3],["into","~Follow up every","center"],
+["shot","wf_edit",{"fu":"~Follow up every","days":"css:input[type=number]","hint":"~days (blank","temp":"~Warm","save":"btn:Save"}],
+["fill","input[type=number]","7"],["wait",1],["shot","wf_seven",{"days":"css:input[type=number]","save":"btn:Save"}],
+["into","btn:Household","center"],["shot","wh_kind",{"one":"btn:One person","house":"btn:Household","biz":"btn:Business / trust"}],
+["btn","Household"],["wait",2],["btn","Add a person to this card"],["wait",2],["fill","input[aria-label='Name'] >> nth=-1","Chris Bennett"],["fill","input[type=email] >> nth=-1","chris.bennett@example.com"],["fill","input[type=tel] >> nth=-1","(352) 555-0141"],["into","btn:Add","center"],
+["shot","wh_add",{"note":"~Everyone below shares","name":"css:input[aria-label='Name'] >> nth=-1","email":"css:input[type=email] >> nth=-1","add":"btn:Add"}],["btn","Add"],["wait",3],["shot","wh_added"],["dump",-700],
+["into","btn:Merge…","center"],["shot","wm_btn",{"merge":"btn:Merge…","arch":"btn:Archive"}],["btn","Merge…"],["wait",2],["fill","ph:Search the duplicate by name, email, or phone","Bennet"],["wait",3],["shot","wm_search"],["dump",-900]]

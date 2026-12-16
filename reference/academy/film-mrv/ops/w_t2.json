@@ -1,0 +1,2 @@
+[["goto","/t/27ZG71JyPMZXGPKPMKI0ebISrdoEAbHO"],["wait",5],["btn","5 stars"],["fill","textarea","Ava made selling our home feel easy. She answered every question the same day and kept us on schedule through closing."],["fill","input[placeholder^='Your name']","Owen B."],
+["shot","wt_client",{"head":"~share a few words","stars":"btn:3 stars","words":"css:textarea","name":"css:input[placeholder^='Your name']","send":"btn:Send it"}],["btn","Send it"],["wait",4],["shot","wt_thanks"],["dump",600]]

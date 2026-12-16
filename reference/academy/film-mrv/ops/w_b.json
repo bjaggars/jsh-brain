@@ -1,0 +1,13 @@
+[["goto","/work"],["tap","Office"],["wait",2],["css","button:has-text('ReportsCommission')"],["wait",3],
+["shot","wy_reports",{"year":"css:button:has-text('Your year')"}],["css","button:has-text('Your year')"],["wait",4],
+["shot","wy_top",{"deals":"~Closed deals","split":"~3 sold · 3 bought","vol":"~Total volume","gci":"~Est. GCI (12 mo)","avg":"~Avg sale price","days":"~Avg days to close","chart":"~Closed volume by month"}],
+["into","~GCI by quarter","start"],["shot","wy_gci",{"q":"~GCI by quarter","note":"~Estimated at a 2.75% per-side rate"}],
+["into","~Pipeline revenue value","start"],["shot","wy_pipe",{"h":"~Pipeline revenue value","vol":"~Pipeline volume","proj":"~Projected GCI (est.)","com":"~Committed (est.)","listed":"~Listed (est.)"}],
+["into","~The ones that got away","start"],["shot","wy_lost",{"h":"~The ones that got away","why":"~Lost to cash at","rec":"~Closed this year"}],
+["goto","/work"],["tap","Clients"],["wait",2],["shot","wi_clients",{"imp":"css:button:has-text('ImportBring in')"}],["css","button:has-text('ImportBring in')"],["wait",3],
+["shot","wi_start",{"how":"~Export your contacts as a CSV","pick":"btn:Choose CSV file"}],["file","input[type=file]","/home/claude/mrvfilm/data/my-contacts.csv"],["wait",3],
+["shot","wi_map",{"file":"~my-contacts.csv","f1":"css:select >> nth=1","f2":"css:select >> nth=2","f3":"css:select >> nth=3","f4":"css:select >> nth=4","f0":"css:select >> nth=0"}],
+["into","~new contacts will be added","center"],["shot","wi_ready",{"carry":"~Carry the unmapped columns","n":"~new contacts will be added","who":"~Adding:","go":"btn:Import 5 contacts","stage":"css:select >> nth=5"}],
+["goto","/work"],["tap","Clients"],["tap","Your book"],["wait",2],["shot","wa_book",{"ag":"btn:Agents"}],["btn","Agents"],["wait",2],
+["shot","wa_list",{"ag":"btn:Agents","row":"~Dana Whitlock","sub":"~Silver Springs Realty · Agent"}],["tap","Dana Whitlock"],["wait",3],["shot","x_a2"],["dump",-900],
+["goto","/work"],["tap","Deals"],["wait",2],["css","button:has-text('Start a buyer')"],["wait",3],["btn","Land / lot"],["wait",2],["shot","x_l1"],["dump",-1500],["btn","Land / lot"],["btn","Rental (lease)"],["wait",2],["shot","x_l2"],["dump",-1500]]

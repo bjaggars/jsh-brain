@@ -1,0 +1,3 @@
+[["goto","/work"],["tap","Listings"],["tap","Active listings"],["wait",1.5],["tapx","418 Sandhill Crane Court"],["wait",3],["into","btn:Deadlines","center"],["shot","we_list",{"dl":"btn:Deadlines"}],["tap","Deadlines"],["wait",3],["into","~Contract deadlines","start"],
+["shot","we_empty",{"h":"~Contract deadlines","read":"css:button:has-text('Read contract')","mine":"btn:Add a deadline myself"}],["dump",-600],
+["file","input[type=file]","/home/claude/mrvfilm/data/Sample-contract-418-Sandhill-Crane-Court.pdf"],["wait",6],["into","~Contract deadlines","start"],["shot","x_e2"],["dump",-600]]

@@ -1,0 +1,3 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["btn","New campaign"],["wait",3],["css","button:has-text('Just listedUses')"],["wait",1.5],["btn","Choose listing"],["wait",1.5],["css","button:has-text('2117 Magnolia Ridge Way')"],["wait",1.5],
+["into","~After you create, a ready-to-post social graphic","center"],["shot","ks_new",{"note":"~After you create, a ready-to-post social graphic","go":"css:button:has-text('Create just listed campaign')"}],
+["css","button:has-text('Create just listed campaign')"],["wait",55],["shot","ks_camp",{"soc":"btn:Social","em":"btn:Email"}],["btn","Social"],["wait",10],["shot","x_soc2"],["dump",3500]]

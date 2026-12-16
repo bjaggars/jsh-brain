@@ -1,0 +1,2 @@
+[["goto","/work"],["tap","Office"],["wait",2],["shot","wy_office",{"rep":"css:button:has-text('ReportsCommission')"}],["css","button:has-text('ReportsCommission')"],["wait",3],
+["shot","wy_reports",{"year":"css:button:has-text('Your year')","week":"css:button:has-text('Your week')","comm":"css:button:has-text('Commission')"}],["css","button:has-text('Your year')"],["wait",4],["shot","x_y1"],["dump",-3000],["wheel",1100],["wait",1],["shot","x_y2"],["wheel",1100],["wait",1],["shot","x_y3"]]

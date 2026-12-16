@@ -176,4 +176,18 @@ Defects from all three batches are logged in the MRV Brain: `myhomevault/docs/BR
 PUBLISHED 12/16 (optional, computer-size, suffix -r33): `k_workflow` (Build a workflow that sends by itself), `k_groups` (Groups: choose who gets your emails), `k_templates` (Save a design and use it again), `k_brand` (Your brand: card, logo, look, and signature). Re-recorded with the Harbor & Oak logo: `campaign` -> mrv-l-campaign-r33, `results` -> mrv-l-results-r33.
 NOT FILMED: "Bring in a Flodesk campaign" (Import a design) waits on myhomevault BOARD AF-22 (raw character codes on the screen).
 Film-set data added 12/16 (TEST, Harbor & Oak): draft workflow "New buyer check-in" (never published); template "Harbor price improved"; automatic group "Hot leads" (temperature is hot); "New client welcome" email preview picture refreshed (workflow still paused). The Ready campaign "Open house - 1420 Live Oak Court" has Hot leads ticked as its audience; never send it.
-Still to film: phone-size lessons 8-22.
+
+PUBLISHED 12/16, second batch (optional `opt:true`, phone-size, suffix -r33; scripts in film-mrv/films_wendy.py, captures capw/):
+M2 `w_testi` Ask a client for a testimonial · `w_follow` Set how often to follow up · `w_house` Put a couple on one card · `w_merge` Merge a duplicate client · `w_import` Import your whole book · `w_agents` Keep other agents in your book
+M3 `w_land` Buyers for land or a rental · M4 `w_reverse` Reach the agents for your listing · M6 `w_deadlines` Pull deadlines from a contract (file mrv-l-w_deadlines-r33b)
+M8 `w_year` Your Year in Review · `w_sky` Connect SkySlope · `w_outlook` Send from your own Outlook · M9 `w_handoff` When an agent leaves: hand off their book
+NOT FILMED: "Post on social media" waits on BOARD AF-23 (Social tab cannot make the post). "Bring in a Flodesk campaign" waits on AF-22. "Run the vault by voice" cannot be recorded in this studio: the assistant only takes a typed command after it stops listening, and it never stops without a real microphone.
+HOW THE STAND-INS WERE MADE (TEST only):
+- SkySlope and Outlook: modules skyslope_sync / mailbox_send / social_publish were switched on for Harbor & Oak during the capture and are OFF again (tenant_modules rows exist, enabled=false). Ava's tm_provider and ms_mailbox_email were set for the capture and are null again. The SkySlope note and "Needs your eye" row came from a stand-in function answer (FN_BODY); no SkySlope account was touched and nothing was stored.
+- Reverse prospecting: ten made-up agents (member ids FILM0001-FILM0015, example.com) on listing 418 Sandhill Crane Court. Nothing was sent.
+- Contract deadlines: a made-up one-page PDF (film-mrv/data/Sample-contract-...pdf, marked TRAINING SAMPLE) filed on 418 Sandhill Crane Court; the TEST function read it for real; four deadlines saved (they also sit on Ava's calendar as tasks).
+- Year in Review: six made-up closed transactions for 2026 (three with sold listings at 77 Paddock Trail, 31 Fox Hollow Court, 12 Azalea Park Lane; three with accepted offers). This changes film-set counts: Listings Closed 3, Buyers Closed 4, Offers 5.
+- Clients: testimonials for Grace Whitfield, Caleb Brooks, Owen Bradley (Maya Ellis has one pending request); Nora Bennett is now a household with Chris Bennett and follows up every 7 days; a duplicate "Nora Bennet" was created and merged; new buyer Reese Calder (land).
+- Magnolia Park Realty: five made-up contacts owned by Marcus Bell. He was NOT deactivated.
+- Marketing: draft campaign "Just listed · 2117 Magnolia Ridge Way".
+shoot.py: new op ["file", css, path]; links on screen now read myrealtyvault.com.

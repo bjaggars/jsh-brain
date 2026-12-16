@@ -1,0 +1,5 @@
+[["goto","/work"],["tap","Deals"],["wait",2],["css","button:has-text('Active buyers')"],["wait",3],["tapx","Reese Calder"],["wait",4],
+["shot","wl_profile",{"name":["~Reese Calder",-1],"edit":"btn:Edit search brief","mls":"btn:Search the MLS","sug":"btn:+ Suggest a home","watch":"~Their saved search is being watched"}],
+["goto","/work"],["tap","Clients"],["tap","Your book"],["wait",2],["btn","Agents"],["wait",2],["tap","Dana Whitlock"],["wait",3],
+["shot","wa_card",{"chip":"~Realtor","line":"~Silver Springs Realty · test","deals":"~Deals together","k1":"btn:They brought the buyer","k2":"btn:They had the listing","k3":"btn:Referral","log":"btn:Log deal"}],
+["css","button[aria-label='Edit Dana Whitlock']",-1],["wait",3],["into","btn:Realtor / referral partner","center"],["shot","wa_edit",{"rp":"btn:Realtor / referral partner"}],["dump",-700]]

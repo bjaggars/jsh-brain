@@ -1,0 +1,6 @@
+[["goto","/work"],["wait",3],["btn","Office"],["wait",1.5],["tapx","Brokerage office"],["wait",2],["tapx","Your office"],["wait",3],["into","css:[data-e2e=office-row]:has-text('Marcus Bell')","center"],
+["shot","wd_roster",{"row":"css:[data-e2e=office-row]:has-text('Marcus Bell')","head":"~4 people · sorted by closed volume"}],
+["css","[data-e2e=office-row]:has-text('Marcus Bell')"],["wait",2.5],["into","css:[data-e2e=office-deactivate]","center"],
+["shot","wd_open",{"detail":"css:[data-e2e=office-row-detail]","off":"css:[data-e2e=office-deactivate]"}],["dump",-1200],
+["css","[data-e2e=office-deactivate]"],["wait",2],["into","css:[data-e2e=office-handoff]","center"],
+["shot","wd_hand",{"panel":"css:[data-e2e=office-handoff]","to":"css:[data-e2e=office-handoff-to]","go":"css:[data-e2e=office-handoff-confirm]","keep":"btn:Keep active","note":"~Their login ends now"}],["dump",-700]]

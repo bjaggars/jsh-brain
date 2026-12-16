@@ -1,0 +1,5 @@
+[["goto","/work"],["tap","Office"],["wait",2],["css","button:has-text('Profile, look and logo')"],["wait",3],["css","button:has-text('Connections')"],["wait",5],["into","~Needs your eye","center"],
+["shot","wk_sky3",{"note":"css:[data-e2e=skyslope-note]","eye":"~Needs your eye","file":"~2117 Magnolia Ridge Wy","same":"css:[data-e2e=skyslope-review-link]","imp":"css:[data-e2e=skyslope-review-import]","skip":"css:[data-e2e=skyslope-review-skip]","sync":"btn:Sync now"}],
+["into","css:[data-e2e=mailbox-connected]","center"],["shot","wo_on",{"h":"~Send from your Outlook","ok":"css:[data-e2e=mailbox-connected]","off":"css:[data-e2e=mailbox-disconnect]"}],
+["goto","/work"],["tap","Clients"],["tap","Your book"],["wait",2],["fill","ph:Search your book","Maya"],["wait",1.6],["tap","Maya Ellis"],["wait",2],["tap","i:EMAIL",-1],["wait",2],["css","button:has-text('Write it myself')"],["wait",2],
+["fill","ph:Subject","Second look at 88 Heron Bend this Saturday?"],["fill","textarea","Hi Maya,\n\nI can get us back into 88 Heron Bend on Saturday at 10.\n\nAva"],["wait",1],["shot","wo_mail",{"pipe":"~Sends from your Outlook","send":"css:button:has-text('Send')"}],["dump",-700]]

@@ -1,0 +1,2 @@
+[["goto","/work"],["tap","Clients"],["tap","Your book"],["wait",2],["fill","ph:Search your book","Elena"],["wait",2],["tap","Elena Park"],["wait",3],["css","button[aria-label='Edit Elena Park']",-1],["wait",3],
+["into","btn:Merge…","center"],["shot","wm_btn",{"merge":"btn:Merge…"}],["btn","Merge…"],["wait",2],["into","~Merge a duplicate into this card","center"],["shot","x_ms"]]

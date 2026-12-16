@@ -1,0 +1,5 @@
+[["goto","/work"],["tap","Clients"],["tap","Your book"],["wait",2],["fill","ph:Search your book","Bennet"],["wait",2],["tap","Nora Bennett"],["wait",3],["css","button[aria-label='Edit Nora Bennett']",-1],["wait",3],
+["fill","input[type=number]","7"],["btn","Save"],["wait",3],["css","button[aria-label='Edit Nora Bennett']",-1],["wait",3],
+["btn","Merge…"],["wait",2],["fill","ph:Search the duplicate by name, email, or phone","Bennet"],["wait",3],["into","~Merge a duplicate into this card","center"],
+["shot","wm_search",{"head":"~Merge a duplicate into this card","q":"ph:Search the duplicate by name, email, or phone","hit":"css:button:has-text('Nora Bennet · (352) 555-0140')"}],
+["css","button:has-text('Nora Bennet · (352) 555-0140')"],["wait",3],["shot","wm_pick"],["dump",-1200]]

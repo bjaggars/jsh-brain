@@ -1,0 +1,1 @@
+[["goto","/work"],["wait",3],["btn","Talk to your assistant"],["wait",4],["tapx","Listening — just talk"],["wait",4],["js","!!document.querySelector('input[placeholder*=\"type a command\"]')"],["dump",-300],["css","div[style*='vaPulse']"],["wait",4],["js","!!document.querySelector('input[placeholder*=\"type a command\"]')"],["dump",-300]]

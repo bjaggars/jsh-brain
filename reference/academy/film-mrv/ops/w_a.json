@@ -1,0 +1,1 @@
+[["goto","/work"],["tap","Clients"],["tap","Your book"],["wait",2],["btn","Add client"],["wait",2.5],["js","[...document.querySelectorAll('input')].slice(0,8).map(i=>[i.type,i.placeholder,i.getAttribute('aria-label')])"]]

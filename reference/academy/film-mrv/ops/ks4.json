@@ -1,0 +1,2 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["css","button:has-text('Just listed · 2117 Magnolia')"],["wait",12],["btn","Social"],["wait",4],
+["shot","ks_render",{"how":"~Render creates the social post","soc":"btn:Social","go":"btn:Render"}],["btn","Render"],["wait",45],["shot","x_soc3"],["dump",3500]]
