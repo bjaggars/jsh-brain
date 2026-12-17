@@ -1,0 +1,4 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["css","button:has-text('Just listed · 2117 Magnolia')"],["wait",12],["shot","x_em9"],["btn","Social"],["wait",20],
+["fill","textarea[placeholder^='Caption']","Just listed in Ocala: 5 beds, 4 baths, 3,410 sq ft at 2117 Magnolia Ridge Way. Message me for a private tour."],["wait",1],
+["shot","ks_post9",{"soc":"btn:Social","post":"css:img[src*='ig_square']","panel":"~POST TO YOUR PAGE","fb":"btn:Facebook","ig":"btn:Instagram","cap":"css:textarea[placeholder^='Caption']","go":"css:button:has-text('Post now as')","use":"~USE THIS POST","ver":"~VERSIONS OF THIS POST"}],
+["js","document.body.innerText.split('Results')[1]?.replace(/\\n+/g,' | ').slice(0,900)"]]
