@@ -54,6 +54,7 @@ FILMS={
   B('card_note','Say what happened',"Pick what it was, a call, text, meeting, or note, and type what happened in your own words.",['kinds','box']),
   B('card_note','Set a follow up, then save',"Choose a follow up, like three days, and tap Save note.",['follow','save'],click='save',shot2='card_saved'),
   B('card_hist','It all lands in History',"The card now says Talked today, and the note is in History for next time.",[[30,425,385,80]]),
+  B('card_arch','Archive a client you are done with',"When you are done working with a client, tap the pencil, then Archive. They leave your book and your follow-up list. Archived, under the filters, still shows them, and Bring back undoes it.",['arch']),
 ]),
 'pipeline':L(2,'Your book, pipeline and import','Your_book_pipeline_and_import',[
   B('clients_panel','Your book is everyone you know',"In Clients, Your book is everyone you work with.",['book'],click='book',shot2='book'),
@@ -69,9 +70,9 @@ FILMS={
   B('buyers_panel','Tap Start a buyer',"Tap Start a buyer. It takes about a minute.",['start'],click='start',shot2='buyer_blank'),
   B('buyer_top','Pick the client',"Choose who it is for. Pick someone already in your book and their details fill in, or enter someone new.",['who']),
   B('buyer_top','Budget, beds, baths',"Enter their budget, and the fewest beds and baths they will accept.",['bmin','bmax','beds','baths']),
-  B('buyer_bottom','Where, must-haves, dealbreakers',"Add the areas they want, their must-haves, and anything to avoid. Separate each with a comma.",['areas','must','deal']),
+  B('buyer_bottom','What they want, and where',"Under Looking for, pick a home type, or land. Then add the areas: cities, counties, or zip codes. Add their must-haves and anything to avoid, each separated by a comma.",['looking','arealabel','areas','must','deal']),
   B('buyer_bottom','Create buyer profile',"Tap Create buyer profile.",['create'],click='create',shot2='buyer_created'),
-  B('bp','The profile tracks the whole journey',"The profile opens. The steps across the top follow your buyer from New all the way to Closed. Swipe the row to see all nine.",['stages','stagerow'],cam='top'),
+  B('bp','The profile tracks the whole journey',"The profile opens. The steps across the top follow your buyer from New all the way to Closed. Swipe the row to see all nine.",['stagerow'],cam='top'),
 ]),
 'preapp':L(3,'Log a pre-approval and track a home','Log_a_pre-approval_and_track_a_home',[
   B('buyers_list','Open the buyer',"In Active buyers, tap the buyer to open their profile.",['elena'],click='elena',shot2='bp'),
@@ -155,7 +156,8 @@ FILMS={
   B('vault_filled','Choose the client',"Choose the client, and which deal the file belongs under.",['client','under']),
   B('vault_filled','Kind and status',"Pick the kind of document, like a disclosure, and its status, like awaiting signature.",['kind','status','title']),
   B('vault_filled','Share it, or keep it private',"Decide whether to share it with the client, or keep it private to you.",['share','private']),
-  B('vault_filled','Choose the file and upload',"Choose the file, or scan paper with your camera, and tap Upload.",['scan','upload'],click='upload',shot2='vaults'),
+  B('vault_filled','Choose the file',"Tap Choose file to pick a file from your phone, or tap Scan with camera for paper.",['scan']),
+  B('vault_scan','Scan paper, page by page',"With the camera, take a photo of each page. Tap Add another page for the next one. All the pages are filed together as one P D F. Then tap Upload.",['add','n','upload'],click='upload',shot2='vaults'),
   B('vaults','It is in their vault',"The document is in the client's vault. Client vaults lists every client and how many files you hold for them.",['owen']),
 ]),
 # ---------------- Module 7
