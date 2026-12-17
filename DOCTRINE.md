@@ -569,14 +569,22 @@ training modes and filming rules: `ACADEMY.md`.
 
 **Testing has two names.** SIT is the automatic ring: does it work. UAT is the walk: a session uses the
 product as a new customer would and reads every screen, the way a How To film is made. The founder cannot
-do user acceptance testing at scale; the Walker carries it. His part is rulings, a spot check, and the
-set-up only he can do. The customer's own reports are the scorecard.
+do user acceptance testing at scale; the Walker carries it. His part is rulings and the set-up only he
+can do. A spot check is his choice, never a gate (12/16/26). The customer's own reports are the scorecard.
 
 1. Both are measured against an **inventory generated from the product's code**, by kind of user.
    Coverage is stated per area — not walked, part, full — for computer, phone and iPhone.
 2. **Two rounds per release:** the areas a change touches are walked before it ships; the rest of the
    product is walked in the background. One full ring at the end, the founder's OK, one release.
-3. **The session that walks is never the session that built.**
+3. **The session that walks is never the session that built, and the builder starts it.** When a build
+   or a change is whole on dev, the build session starts the Walker itself as a separate agent that has
+   not seen the build, and gives it only the test address, the film-set logins and `UAT-WALKER.md`. The
+   Walker walks, the builder fixes, the Walker walks again until it is clean. The founder does not open a
+   second chat for this and **does not walk** (Brice, 12/16/26: *"I am NOT going to be doing the
+   walkthru. That is why I built the UAT-walker to do this. I do not have the bandwidth to be the
+   bottleneck."*). No step in any build or release waits on the founder's own hands on the product. He
+   reads one short report (what was covered, what was fixed, what could be better, the decisions that
+   need his ruling) and says release or not.
 4. **The Walker fixes plain defects on the development branch and opens the screen again.** It may decide
    wording, labels, layout and bug fixes alone. Anything that changes what a customer receives or sees is
    built the safer way and listed first. Anything that would overturn a founder decision is held for a

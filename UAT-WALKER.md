@@ -161,12 +161,21 @@ two days; most were fixed the same day, on the development branch, for one relea
 4. **The four BRAIN files** under `docs/BRAIN/uat/`: `APPROACH.md` (the rules for this product),
    `walks.json` (what has been walked, by area), `DECISIONS-FOR-REVIEW.md`, and the findings on the
    product's BOARD.
-5. **Two rounds per release.** Round 1 before release: walk the areas the change touches. Round 2 in the
+5. **The builder starts the Walker; the founder does not** (Brice, 12/16/26, DOCTRINE section 22.3). When
+   the build or the change is whole on dev, the build session starts the Walker as a separate agent that
+   has not seen the build. It is handed three things only: the test address, the film-set logins, and this
+   file. It is not handed the build chat, the plan, or the builder's notes; fresh eyes are the point. The
+   builder fixes what it finds and the Walker walks again until clean. Nobody waits for the founder to
+   open a second chat or to walk.
+6. **Two rounds per release.** Round 1 before release: walk the areas the change touches. Round 2 in the
    background: walk the rest. One full ring at the end, the founder's OK, one release.
-6. **The customer is the scorecard.** Every defect a customer reports is traced to the check that should
+7. **The customer is the scorecard.** Every defect a customer reports is traced to the check that should
    have caught it, and that check is added.
 
 ## The founder's part
 
-Rulings, a spot check, and the set-up only he can do (a test inbox, a test phone number). The Walker
-carries the rest.
+Rulings, and the set-up only he can do (a test inbox, a test phone number). The Walker carries the rest.
+
+**He does not walk** (Brice, 12/16/26). A spot check is his choice, never a gate. What reaches him is one
+short report in the customer's words: what was covered and as whom, what was fixed, what could be
+better, and only the decisions that need his ruling. He reads it and says release or not.
