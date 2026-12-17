@@ -565,6 +565,10 @@ scripts with the release; a new screen or task files its lesson in the same brea
 sweep on any product with a campus includes "lessons flagged and not yet re-recorded." Full rule,
 training modes and filming rules: `ACADEMY.md`.
 
+**New products (Brice, 12/16/26):** after a clean walk the build session starts a film agent itself and the
+product overview film arrives with the walk report; nothing leaves JSH before the founder approves it.
+Lessons and a campus are made only on his word. Detail: `ACADEMY.md`, "A new product".
+
 ## §22 · The UAT Walker: SIT is the ring, UAT is the walk (Brice, 11/19/26, all products)
 
 **Testing has two names.** SIT is the automatic ring: does it work. UAT is the walk: a session uses the

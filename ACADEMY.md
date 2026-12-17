@@ -41,6 +41,22 @@ Training that no longer matches the product is worse than no training. So:
 Until the Academy has its own database, the flags live in the campus's lesson map (a "Flagged" column)
 and in the product BRAIN's open loops.
 
+## A new product: the overview film is automatic, lessons wait for the word (Brice, 12/16/26, all products)
+The founder does not start the filming and does not open a second chat for it.
+
+1. **Overview film: automatic after a clean walk.** When the UAT Walker's walk of a new build is clean
+   (DOCTRINE section 22), the build session starts a film agent itself, as a separate agent. It is handed
+   the test address, the film-set logins, this file and `reference/academy/film/`. It produces the product
+   overview film (about two minutes, one per audience) on the same film set the Walker used, following
+   the filming rules below.
+2. **The film arrives with the walk report.** The founder gets one message: the walk report and the film.
+3. **Nothing leaves JSH before the founder approves the film.** No prospect, client or public page sees it
+   until he says so. This is the one step that is his.
+4. **Lessons, module intros and a campus are made only on the founder's word.** On a pitch build the
+   screens will change after the prospect reacts, and every change means re-recording. Build the campus
+   when someone commits, or when he asks.
+5. **A film that no longer matches the product is re-made the same way,** under the Academy law above.
+
 ## Training mode by product (founder, 11/12/26)
 | Product | Mode |
 |---|---|
