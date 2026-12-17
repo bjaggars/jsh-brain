@@ -191,3 +191,8 @@ HOW THE STAND-INS WERE MADE (TEST only):
 - Magnolia Park Realty: five made-up contacts owned by Marcus Bell. He was NOT deactivated.
 - Marketing: draft campaign "Just listed · 2117 Magnolia Ridge Way".
 shoot.py: new op ["file", css, path]; links on screen now read myrealtyvault.com.
+
+PUBLISHED 12/16 evening (suffix -r34, filmed on R32.20 = TEST only until the founder's "release"): M8 `w_voice` Run your day by voice (typed commands; phone) · M7 `k_social` Post a listing on Facebook and Instagram (computer-size; Page connection is a stand-in answer, Post now never pressed) · M7 `k_import` Bring in a design from Flodesk (computer-size; made-up PNG data/spring-open-house-note.png). All 22 of Wendy's requested lessons are now published.
+To film the voice panel locally, remove React.StrictMode from src/main.jsx for the run (never commit it) and stub speechSynthesis.speak so the answer stays on screen (ops/kv5.json).
+Film-set data added: template "Spring open house note"; a voice note on Maya Ellis; a social render on "Just listed · 2117 Magnolia Ridge Way". social_publish is OFF again.
+OWED RE-RECORDS from R32.19 release note: "Add a document to a vault" (Scan → Add another page), "Work a client card" (Archive button), "Start a buyer profile" (two relabelled fields), any lesson showing a client text preview ("Agent, Office: …"); "Create a just listed email" only if the greyed Create button is on film.

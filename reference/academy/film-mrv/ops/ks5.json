@@ -1,0 +1,1 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["css","button:has-text('Just listed · 2117 Magnolia')"],["wait",12],["btn","Social"],["wait",60],["shot","x_soc5"],["dump",3500]]

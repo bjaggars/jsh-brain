@@ -63,4 +63,20 @@ FILMS={
   B('kb_sig','Signature and logo',"Further down, write your email signature and click Save signature. It goes under every email you send a client, and it is yours alone. Upload your logo, and click Save profile.",['sig','save','savep']),
   B('kb_look','Look and logo',"In Look and logo, choose white or dark, pick one accent color, and upload your brokerage logo. Your clients' vaults follow the same look. Click Save profile.",['white','dark','blue','green','gold','violet','brok','save']),
 ]),
+'k_social':L('Post a listing on Facebook and Instagram','Post_on_social_media',[
+  B('ks_off','Connect your Page once',"To post from MyRealtyVault, connect your Facebook Page once. In Marketing, open Emails, and click Connect your Page.",['line','go'],click='go',shot2='ks_primer'),
+  B('ks_primer','Three quick questions',"Facebook asks three things. Pick your business Page. Tick your Instagram account, or posts go to Facebook only. Then save on the review screen.",['h','p1','p2','p3']),
+  B('ks_on','Connected',"When it is connected, the page shows which Page you post as.",['as']),
+  B('ks_camp','Open a campaign, click Social',"Every campaign has an email and a social post. Open a campaign and click Social.",['soc'],click='soc',shot2='ks_post'),
+  B('ks_post','The post makes itself',"The social post is designed from the listing and drawn for you, in your brand. The headline follows the campaign: just listed, open house, new price, under contract, or just sold.",['post']),
+  B('ks_post','Choose channels and post',"Check Facebook, Instagram, or both. Add a caption if you want one, and click Post now. Download saves the picture to post anywhere else.",['panel','fb','ig','cap','go']),
+]),
+
+'k_import':L('Bring in a design from Flodesk','Bring_in_a_design',[
+  B('ki_emails','Click Import a design',"Have an email you love in Flodesk or another tool? Bring it with you. In Marketing, open Emails, and click Import a design.",['imp'],click='imp',shot2='ki_how'),
+  B('ki_how','Bring it however you have it',"Bring it as a P D F, a saved email, or screenshots. Or paste the email's link: in Flodesk, open the email, find View in browser, and copy that address.",['how','cap','link']),
+  B('ki_fill','Name it and choose its shelf',"Choose your file, name the design, and pick the shelf it belongs on. Then click Rebuild it as my template.",['file','name','shelf','go'],click='go',shot2='ki_done'),
+  B('ki_done','Rebuilt as your own',"The studio rebuilds it as your own design and saves it to My templates. The words and layout carry over, and every line stays editable.",['done','prev']),
+  B('ki_done','Photos and brand are yours',"Photos in the original become yours to add from your library. Your fonts, colors, and sign-off dress it when you click Start a campaign with it.",['note','go']),
+]),
 }

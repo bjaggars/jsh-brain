@@ -89,4 +89,13 @@ FILMS={
   B('wd_hand','Hand off the book first',"Before the seat goes dark, the book has to land somewhere. Choose who takes their contacts, listings, deals, and open tasks.",['panel','to']),
   B('wd_hand','Hand off and deactivate',"Tap Hand off and deactivate. Their login ends right away, history keeps their name on every record, and the seat is free for your next agent.",['go','note','keep']),
 ]),
+'w_voice':L(8,'Run your day by voice','Run_your_day_by_voice',[
+  B('wv_today','Tap the mic',"Your assistant is one tap away on every screen. Tap the mic.",['mic'],click='mic',shot2='wv_listen'),
+  B('wv_listen','Talk, or type',"It starts listening right away. Just talk, and it sends when you stop. In a quiet room, type the same words in the box below.",['state','hint','type']),
+  B('wv_q1','Ask a question',"Ask it anything about your day, such as: what do I need to do today?",['type'],shot2='wv_a1'),
+  B('wv_a1','It answers from your book',"It answers from your own book, out loud and on screen: who needs you, and why.",['ans']),
+  B('wv_q2','Give it a job',"Give it a job the same way. Add a note for a client, create a task, or draft an email or a text.",['type'],shot2='wv_confirm'),
+  B('wv_confirm','It reads it back first',"Before it changes anything, it reads the job back. Say yes or tap Do it. If it heard you wrong, just say it again.",['read','fix','go','no']),
+  B('wv_note','Done, and in their History',"The client's card opens, and the note is saved in their History as a voice note.",['h','n','body']),
+]),
 }

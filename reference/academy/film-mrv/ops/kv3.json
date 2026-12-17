@@ -1,0 +1,6 @@
+[["goto","/work"],["wait",3],["shot","wv_today",{"mic":"btn:Talk to your assistant"}],["btn","Talk to your assistant"],["wait",4],["into","css:input[placeholder*='type a command']","center"],
+["shot","wv_listen",{"state":"~Listening — just talk","hint":"~You can also type below","type":"css:input[placeholder*='type a command']"}],
+["fill","input[placeholder*='type a command']","What do I need to do today?"],["wait",1],["shot","wv_q1",{"type":"css:input[placeholder*='type a command']"}],["key","Enter"],
+["wait",5],["shot","x_va"],["js","document.body.innerText.split('Voice assistant')[1]?.slice(0,500)"],["wait",3],["shot","x_vb"],["js","document.body.innerText.split('Voice assistant')[1]?.slice(0,500)"],["wait",3],["shot","x_vc"],["js","document.body.innerText.split('Voice assistant')[1]?.slice(0,500)"],
+["wait",6],["btn","Talk to your assistant"],["wait",4],["fill","input[placeholder*='type a command']","Add a note for Maya Ellis: she wants a fenced yard for her dog"],["wait",1],["shot","wv_q2",{"type":"css:input[placeholder*='type a command']"}],["key","Enter"],["wait",9],["shot","x_vd"],["dump",-900],
+["js","[...document.querySelectorAll('button')].filter(b=>b.offsetParent).map(b=>(b.getAttribute('data-e2e')||'')+':'+b.textContent.slice(0,20)).filter(t=>t.length>1).slice(-14)"]]

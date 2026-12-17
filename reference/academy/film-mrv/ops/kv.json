@@ -1,0 +1,4 @@
+[["goto","/work"],["wait",3],["btn","Talk to your assistant"],["wait",5],["into","css:input[placeholder*='type a command']","center"],
+["shot","wv_listen",{"panel":"~Voice assistant","state":"~Listening — just talk","hint":"~You can also type below","type":"css:input[placeholder*='type a command']"}],
+["fill","input[placeholder*='type a command']","What do I need to do today?"],["wait",1],["shot","wv_q1",{"type":"css:input[placeholder*='type a command']"}],["key","Enter"],["wait",14],["shot","x_v3"],["dump",-900],
+["js","[...document.querySelectorAll('button')].filter(b=>b.offsetParent).slice(-10).map(b=>(b.getAttribute('aria-label')||b.textContent).slice(0,24))"]]

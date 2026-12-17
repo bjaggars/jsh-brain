@@ -1,0 +1,4 @@
+[["goto","/work"],["wait",3],["js","(()=>{window.speechSynthesis.speak=function(){};window.speechSynthesis.cancel=function(){};return 1})()"],
+["btn","Talk to your assistant"],["wait",4],["fill","input[placeholder*='type a command']","Add a note for Maya Ellis: she wants a fenced yard for her dog"],["wait",1],["key","Enter"],["wait",9],
+["shot","wv_confirm",{"read":"~Adding a note on Maya Ellis","fix":"~Got it wrong?","go":"btn:Do it","no":"btn:Cancel"}],["btn","Do it"],["wait",6],["shot","x_ve"],["js","document.body.innerText.split('Voice assistant')[1]?.slice(0,400)"],
+["js","[...document.querySelectorAll('button')].filter(b=>b.offsetParent).map(b=>(b.getAttribute('data-e2e')||'')+':'+b.textContent.slice(0,20)).filter(t=>!t.startsWith('home-')&&!t.startsWith('phone-')&&t.length>1)"]]

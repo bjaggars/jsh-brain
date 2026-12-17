@@ -1,0 +1,3 @@
+[["goto","/work"],["wait",3],["js","(()=>{try{window.speechSynthesis.speak=function(){};window.speechSynthesis.cancel=function(){};return 'stub'}catch(e){return String(e)}})()"],["btn","Talk to your assistant"],["wait",4],
+["fill","input[placeholder*='type a command']","What do I need to do today?"],["wait",1],["key","Enter"],
+["wait",10],["shot","x_va"],["js","document.body.innerText.split('Voice assistant')[1]?.slice(0,700)"],["wait",8],["js","document.body.innerText.split('Voice assistant')[1]?.slice(0,200)"]]

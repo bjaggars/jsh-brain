@@ -1,0 +1,5 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["shot","ki_emails",{"imp":"btn:Import a design"}],["btn","Import a design"],["wait",3],
+["shot","ki_how",{"how":"~Bring it however you have it","cap":"~THE CAPTURE","link":"css:input[placeholder^='https://']"}],
+["file","input[type=file]","/home/claude/mrvfilm/data/spring-open-house-note.png"],["wait",2],["fill","input[placeholder^='e.g. My Flodesk']","Spring open house note"],["wait",1],
+["shot","ki_fill",{"file":"~spring-open-house-note","name":"css:input[placeholder^='e.g. My Flodesk']","shelf":"css:select >> nth=-1","go":"btn:Rebuild it as my template"}],
+["btn","Rebuild it as my template"],["wait",75],["shot","x_i1"],["dump",2500]]

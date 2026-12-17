@@ -1,0 +1,2 @@
+[["goto","/work"],["wait",6],["btn","Marketing"],["wait",3],["css","button:has-text('Design, send and schedule')"],["wait",4],["into","css:[data-e2e=social-connected]","center"],["shot","ks_on",{"as":"css:[data-e2e=social-connected]"}],
+["css","button:has-text('Just listed · 2117 Magnolia')"],["wait",12],["shot","ks_camp",{"soc":"btn:Social","em":"btn:Email"}],["btn","Social"],["wait",25],["shot","x_soc6"],["dump",4000]]
