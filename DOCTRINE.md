@@ -605,3 +605,31 @@ can do. A spot check is his choice, never a gate (12/16/26). The customer's own 
 
 The full role, the lessons, and how a product adopts it: `UAT-WALKER.md`.
 
+
+## §23 · Handoffs arrive in the handoff repository (Brice, 12/24/26, all products)
+
+*"There has to be an easier / automated way to do all the build steps, i.e. export the blueprint, paste in chat,
+etc.... Maybe the documents get stored in the workshop brain or somewhere and you open a new chat and have it
+reference the brain for the product to get up to speed and access the new changes."*
+
+The JSH AI Workshop Platform writes everything a build session needs into one private repository,
+**`bjaggars/jsh-handoffs`**, one folder per app. The Product Engineer gives a build session one line that names the
+folder and the file to read. He does not export, attach or paste at length.
+
+1. **What is in an app's folder.** `README.md` (what is here and what was written last), `START.md` (the opening
+   message for a first build, with the perimeter details), `package.md` (the build package) and `screens.html`
+   (every prototype screen), both always the latest, and `rounds/round-N.md` for each change round after the build,
+   with his ruling on every change. `rounds/round-N-follow-up.md` appears when a line that was a question to the
+   facilitator is settled later.
+2. **Read it, never write it.** The folder is written by the Workshop Platform and overwritten on the next write.
+   The Blueprint in the Workshop Platform is the source of truth. A build session that finds something wrong in the
+   package says so in its report; it does not edit the folder.
+3. **New to an app? Read the folder first.** `README.md`, then `START.md`, then the newest file in `rounds/`. That
+   is how a new chat gets up to speed without the Product Engineer re-explaining.
+4. **A round file is an instruction with rulings.** Build only what is under BUILD. Lines under DO NOT BUILD are his
+   ruling and are not added in any form. Lines waiting on the facilitator are not built until a follow-up says so.
+5. **Copy what you need into the product's own BRAIN.** The handoff folder is the inbox. The record of what was
+   built, and why, still lives in the product's repository (section 1 and the BRAIN rules).
+6. **Folders under `test/` are practice,** written by the Workshop Platform's test site. Never build from them.
+
+Not built yet (12/24/26): the return trip. Walk reports and build reports still come back through the chat.
