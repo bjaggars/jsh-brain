@@ -630,12 +630,14 @@ folder and the file to read. He does not export, attach or paste at length.
    ruling and are not added in any form. Lines waiting on the facilitator are not built until a follow-up says so.
 5. **Copy what you need into the product's own BRAIN.** The handoff folder is the inbox. The record of what was
    built, and why, still lives in the product's repository (section 1 and the BRAIN rules).
-6. **Folders under `test/` are practice,** written by the Workshop Platform's test site. Never build from them.
-6. **Report back in the folder, not through the Product Engineer** (founder 12/24/26: "I thought we changed the
+6. **Folders under `test/` are practice,** written by the Workshop Platform's test site. Never build an app from
+   them. The one exception is a rehearsal of the build agent (BUILD-AGENT.md section 6), which writes only inside
+   that folder's `build/`.
+7. **Report back in the folder, not through the Product Engineer** (founder 12/24/26: "I thought we changed the
    whole build process so I'm not copying and pasting into a chat"). A build session attaches the handoff repository
    with push access and keeps four files in the app's `build/` folder, committed to main as it works. The Workshop
    Platform reads them onto his build dashboard.
-   - `status.json`: `{"for":"first" or "revision-N","state":"working"|"blocked"|"built"|"walked","done":7,"total":18,
+   - `status.json`: `{"for":"first" or "revision-N","state":"working"|"blocked"|"built"|"walked","by":"agent" (the build agent only; a chat session leaves it out),"done":7,"total":18,
      "now":"one plain line","version":"1.2","test_url":"https://...","updated_at":"<ISO time>"}`. Written at the
      start, after each item of the work order, and whenever the state changes. `done` and `total` count the items of
      that work order.
@@ -653,4 +655,4 @@ folder and the file to read. He does not export, attach or paste at length.
    A work order written before 12/24/26 does not carry this instruction. A session working from one starts
    reporting back when he tells it to follow this rule.
 
-Not built yet (12/24/26): the return trip. Walk reports and build reports still come back through the chat.
+The return trip was proven 12/24/26 on Aging-in-Place revision 1: the build reported its count and three questions, his answers reached `build/answers.json`, and the build built them in. BUILD-AGENT.md says how a session that starts by itself uses the same files.
