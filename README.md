@@ -38,3 +38,4 @@ doctrine is the fast, safe road for a portfolio at this stage.
 ## Session protocol
 Any JSH product session: read the product's BRAIN first, consult this repo
 for process, update both in the same commits as the work they describe.
+- `BUILD-AGENT.md`: the build agent. A session that starts on a schedule, takes an unstarted work order from the handoff repository, builds it and reports back (founder 12/24/26).
