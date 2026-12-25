@@ -621,7 +621,7 @@ folder and the file to read. He does not export, attach or paste at length.
    (every prototype screen), both always the latest, and `revisions/revision-N.md` for each revision after the build (a set of changes; called a "change round" before 12/24/26, and revisions written before then stay where they were, under `rounds/round-N.md`),
    with his ruling on every change. `revisions/revision-N-follow-up.md` appears when a line that was a question to the
    facilitator is settled later.
-2. **Read it, never write it.** The folder is written by the Workshop Platform and overwritten on the next write.
+2. **Read it; write only in `build/`.** Everything outside `build/` is written by the Workshop Platform and overwritten on the next write. A build session never edits it (rule 6 says what it does write).
    The Blueprint in the Workshop Platform is the source of truth. A build session that finds something wrong in the
    package says so in its report; it does not edit the folder.
 3. **New to an app? Read the folder first.** `README.md`, then `START.md`, then the newest file in `revisions/` (or `rounds/` if there is no `revisions/` yet). The folder's `README.md` lists each revision's file. That
@@ -631,5 +631,23 @@ folder and the file to read. He does not export, attach or paste at length.
 5. **Copy what you need into the product's own BRAIN.** The handoff folder is the inbox. The record of what was
    built, and why, still lives in the product's repository (section 1 and the BRAIN rules).
 6. **Folders under `test/` are practice,** written by the Workshop Platform's test site. Never build from them.
+6. **Report back in the folder, not through the Product Engineer** (founder 12/24/26: "I thought we changed the
+   whole build process so I'm not copying and pasting into a chat"). A build session attaches the handoff repository
+   with push access and keeps four files in the app's `build/` folder, committed to main as it works. The Workshop
+   Platform reads them onto his build dashboard.
+   - `status.json`: `{"for":"first" or "revision-N","state":"working"|"blocked"|"built"|"walked","done":7,"total":18,
+     "now":"one plain line","version":"1.2","test_url":"https://...","updated_at":"<ISO time>"}`. Written at the
+     start, after each item of the work order, and whenever the state changes. `done` and `total` count the items of
+     that work order.
+   - `questions.json`: a list, only for what cannot be settled from the package and his rulings:
+     `[{"id":"short-slug","for":"revision-N","question":"...","recommend":"what you would do and why","asked_at":"<ISO time>"}]`.
+     Keep building everything that does not depend on the answer. Never remove a question once asked.
+   - His answers arrive in `build/answers.json`, written by the Workshop Platform: `[{"id","choice":"recommend"|"other","text"}]`.
+     Pull and read it before each item. Never edit it.
+   - `walk.md`: the UAT walker's latest report. `report.md`: the build report for the facilitator (section 21 format).
+   - No passwords, keys or real personal data in any of these files. A file the dashboard cannot read is shown to
+     him as a problem, so keep to the shapes above.
+   A work order written before 12/24/26 does not carry this instruction. A session working from one starts
+   reporting back when he tells it to follow this rule.
 
 Not built yet (12/24/26): the return trip. Walk reports and build reports still come back through the chat.
