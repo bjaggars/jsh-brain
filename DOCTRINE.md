@@ -644,6 +644,8 @@ folder and the file to read. He does not export, attach or paste at length.
      Keep building everything that does not depend on the answer. Never remove a question once asked.
    - His answers arrive in `build/answers.json`, written by the Workshop Platform: `[{"id","choice":"recommend"|"other","text"}]`.
      Pull and read it before each item. Never edit it.
+   - Before each item, also pull and read the app's folder again. A line that was waiting on the facilitator is
+     settled in a follow-up file beside the revision file (`...-follow-up.md`); he does not carry it to the session.
    - `walk.md`: the UAT walker's latest report. `report.md`: the build report for the facilitator, in the order the work order gives (WHERE IT STANDS, WHERE THE BUILD DIFFERS FROM WHAT THE CLIENT SAID, WHAT IT DOES NOT DO YET, SENSITIVE DATA, CLAIMS TO KEEP STRAIGHT, THE WORKSHOP PACKAGE, STILL THE FACILITATOR'S). For a revision: the same order, covering what the revision changed.
    - `state` is `built` when every item is built and `walked` only when a UAT walk has come back clean. He is asked to tell the facilitator on `walked`, not before.
    - No passwords, keys or real personal data in any of these files. A file the dashboard cannot read is shown to
